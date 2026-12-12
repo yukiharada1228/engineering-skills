@@ -1,4 +1,4 @@
-# Engineering Video Skills
+# Engineering Skills
 
 日本語の技術・プレゼン動画26本に基づく23個のAgent Skillsに、AIcia Solid Projectの数学・機械学習11再生リストを追加しています。独自に再構成した資料であり、登壇者による公式・監修済みのSkillsではありません。
 
