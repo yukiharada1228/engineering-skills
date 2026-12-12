@@ -3,9 +3,32 @@
 import json, pathlib, re
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 
+def check_documents(video_ids):
+    """Non-video sources (articles, slides, repositories, user notes) that were actually read."""
+    path = ROOT / 'sources/documents.json'
+    if not path.exists():
+        return []
+    documents = json.loads(path.read_text())
+    seen = set()
+    for doc in documents:
+        ident = doc['id']
+        assert re.fullmatch(r'[a-z0-9][a-z0-9-]+', ident) and ident not in seen and ident not in video_ids, ident
+        seen.add(ident)
+        assert doc['kind'] in {'article', 'slides', 'repository', 'book', 'user-notes'}, ident
+        assert doc.get('url') or doc['kind'] == 'user-notes', ('Document needs url', ident)
+        review = doc['review']
+        assert review['status'] in {'read', 'unreadable'}, ident
+        assert re.fullmatch(r'\d{4}-\d{2}-\d{2}', review['reviewed_on']), ident
+        assert review.get('scope'), ('Document review needs scope', ident)
+        if review['status'] == 'read':
+            assert (ROOT / 'sources/notes' / f'{ident}.md').is_file(), ('Read document without notes', ident)
+    # Only documents whose content was read may justify a skill reference.
+    return [d for d in documents if d['review']['status'] == 'read']
+
 def main():
     videos = json.loads((ROOT / 'sources/videos.json').read_text())
     ids = {v['id'] for v in videos}
+    documents = check_documents(ids)
     assert len(ids) == len(videos), 'Duplicate source ID'
     playlists_path = ROOT / 'sources/playlists.json'
     if playlists_path.exists():
@@ -39,7 +62,8 @@ def main():
         for ref in refs:
             text = ref.read_text()
             matches = re.findall(r'youtube\.com/watch\?v=([\w-]{11})&t=(\d+)s', text)
-            assert matches, ref
+            cited = [d for d in documents if d['url'] and d['url'] in text or f"source-id: {d['id']}" in text]
+            assert matches or cited, ('Reference cites no registered source', ref)
             for ident, second in matches:
                 assert ident in ids, (ref, ident)
                 duration = next(v['duration'] for v in videos if v['id'] == ident)
@@ -51,7 +75,7 @@ def main():
         if any(part in {'local', '.git', '.venv'} for part in path.relative_to(ROOT).parts):
             continue
         assert path.suffix not in forbidden, path
-    print(f'OK: {count} skills, {len(videos)} sources; references resolve; no raw media in distribution')
+    print(f'OK: {count} skills, {len(videos)} videos, {len(documents)} documents; references resolve; no raw media in distribution')
 
 if __name__ == '__main__':
     main()

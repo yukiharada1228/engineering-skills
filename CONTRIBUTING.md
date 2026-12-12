@@ -8,6 +8,10 @@
 4. `python3 scripts/prepare.py index --id=XXXXXXXXXXX` でタイトル・尺を更新し、全文字幕を時刻付きテキストにする。動画はffprobeで尺を比較し、SHA-256をローカルへ記録する。
 5. `python3 scripts/prepare.py frames --id=XXXXXXXXXXX` で補助の静止画を作れる。これは全編視聴の代わりではない。音声・画面を確認し、聞き取れない用語、無音区間、実演の意味を追う。確認した区間・方法・未確認範囲を残す。
 
+## 記事・スライド・リポジトリ・メモを追加する
+
+動画以外の出典は `sources/documents.json` に `id`（英小文字・数字・ハイフン）、`kind`（article / slides / repository / book / user-notes）、`url`、`title`、`author`、`published`、`review`（`status`、`reviewed_on`、`scope`）を登録する。本文を実際に読んだものだけ `status: read` とし、読めた範囲（本文全体、スライドの抽出テキストのみ等）を`scope`へ書く。有料・取得失敗で読めなかった資料は `unreadable` として登録し、Skillの根拠にしない。URLのない聴講メモ等は `user-notes` とし、referenceに `source-id: <id>` を書いて紐付ける。登壇者が記録されていないメモを特定の人の主張として書かない。出典メモは `sources/notes/<id>.md` に置き、referenceへ同じ内容を同梱する。
+
 ## 内容の整理
 
 `sources/notes/<id>.md` に、実際の登壇者、主題、話題の時刻リンク、適用条件、未実施の提案、当時の仕様、解釈の限界を書く。自動字幕の誤認識や説明の簡略化をそのまま手順にしない。仕様の補正には対象バージョンの一次資料を使い、講演の主張とは区別する。全文字幕やスライドの転記を配布しない。

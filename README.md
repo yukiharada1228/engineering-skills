@@ -2,7 +2,7 @@
 
 日本語の技術・プレゼン動画26本に基づく23個のAgent Skillsに、AIcia Solid Projectの数学・機械学習11再生リストを追加しています。独自に再構成した資料であり、登壇者による公式・監修済みのSkillsではありません。
 
-**現在は全118個ともDRAFTです。** 前回の12本は字幕を読み、代表映像を確認しました。2026-11-25にユーザーから字幕中心の確認でよいとの了承があり、音声付き全編視聴を必須の完了条件から外しました。実施していない視聴を実施済みとは記録しません。
+**現在は全123個ともDRAFTです。** 前回の12本は字幕を読み、代表映像を確認しました。2026-11-25にユーザーから字幕中心の確認でよいとの了承があり、音声付き全編視聴を必須の完了条件から外しました。実施していない視聴を実施済みとは記録しません。
 
 AIcia追加分は11リスト・延べ196本、重複を除いて161本・約67時間です。**全161本の字幕全文を精読し、95個のSkillへ整理しました。今回依頼された範囲のSkill化は完了しています。** 既存23個と合わせて全118個です。動画本体と日本語字幕も全161本取得済みです。
 
@@ -21,7 +21,7 @@ npx skills add yukiharada1228/engineering-video-skills --list
 # 必要なSkillをCodexのユーザー領域へ導入
 npx skills add yukiharada1228/engineering-video-skills --skill presentation-story-rehearsal -a codex -g
 
-# 全118個をCodexへ導入（全件DRAFT）
+# 全123個をCodexへ導入（全件DRAFT）
 npx skills add yukiharada1228/engineering-video-skills --skill '*' -a codex -g
 ```
 
@@ -151,6 +151,11 @@ npx skills add yukiharada1228/engineering-video-skills --skill '*' -a codex -g
 | [next-app-router-data-security](skills/next-app-router-data-security/SKILL.md) | DTOの転送境界・Server Actionsの本人確認と対象認可 | ムーザルちゃんねる Next.jsセキュリティ |
 | [reversible-development-workflow](skills/reversible-development-workflow/SKILL.md) | 原因仮説、技術検証、価値の増分、戻せる変更と作業履歴 | 和田卓人 私の開発ワークフロー |
 | [presentation-story-rehearsal](skills/presentation-story-rehearsal/SKILL.md) | プレゼン構成、話と表示の同期、録画練習、質疑 | リ レウォン 漢字ミッションの発表 |
+| [design-system-layout-governance](skills/design-system-layout-governance/SKILL.md) | 複数製品のデザインシステム、レイアウト原則の言語化、版と要望の判断 | OPTiM記事2本・聴講メモ |
+| [deterministic-frontend-rules](skills/deterministic-frontend-rules/SKILL.md) | 配置・依存の向き・書き方のリンター化、画面とユースケースの対応 | 弁護士ドットコム スライド2本・聴講メモ |
+| [frontend-test-layering](skills/frontend-test-layering/SKILL.md) | テストの種類と実行時機、getByRole、観点の雛形、MSWの環境分け | 聴講メモ・弁護士ドットコム カバレッジ100% |
+| [takt-agent-workflow-design](skills/takt-agent-workflow-design/SKILL.md) | AIエージェントの手順・レビューの戻り・承認点をTAKTで定義 | nrslib/takt文書・聴講メモ |
+| [zero-day-preventive-stop](skills/zero-day-preventive-stop/SKILL.md) | 修正版公開前の予防停止、入手経路の棚卸し、案内と再開 | コドモン PHP2Shell振り返り |
 
 $factor-analysis-vs-pca は潜在構造の解釈と圧縮を選び分ける場面、$bayes-conditioning は逆確率の計算に使えます。
 
@@ -165,7 +170,8 @@ skills/<name>/SKILL.md           判断・実行手順
 skills/<name>/references/       同梱する出典メモ
 sources/playlists.json          シリーズ別一覧・重複する所属
 sources/videos.json             URL、取得タイトル、尺、元の指定
-sources/notes/<video-id>.md      独自メモ、時刻リンク、限界
+sources/documents.json          記事・スライド・リポジトリ・聴講メモ等の動画以外の出典
+sources/notes/<id>.md           独自メモ、時刻リンク、限界
 scripts/                        取得、追加、検証、対応監査
 local/                          元動画・字幕・画像・取得ログ（Git対象外）
 docs/                           確認状態と拡張手順
@@ -177,7 +183,9 @@ docs/                           確認状態と拡張手順
 
 動画・字幕・スライドは各権利者の資料です。GitHubには元動画、全文字幕、抽出画像を含めません。ローカルの `local/raw/<video-id>/` に保存します。配布するのは自作の手順・要点・出典リンクです。各Skillのreferenceにも出典を同梱し、切り出して導入しても追跡できるようにしています。
 
-ソースごとの原資料は [sources/videos.json](sources/videos.json) と [sources/notes](sources/notes) から参照できます。
+ソースごとの原資料は [sources/videos.json](sources/videos.json)、[sources/documents.json](sources/documents.json) と [sources/notes](sources/notes) から参照できます。
+
+2026-12-12に、デザインシステム・フロントエンド設計・テスト・AIエージェントの手順・脆弱性対応に関する記事3本、スライド3本、TAKTの文書と聴講メモを確認し、5個のSkillを追加しました。動画以外の出典は`sources/documents.json`へ登録し、本文を読めなかった資料（有料のZennの章）は根拠にしていません。聴講メモは登壇者が記録されていないため、特定の登壇者の主張としては扱いません。
 
 2026-11-27に新規指定4本の動画・字幕を取得し、字幕全文を精読して4個のSkillを追加しました。SQLは書籍の案内と具体例、フロントエンドは性能の調査、LLM枠はAI生成コードの検証が対象です。当時残っていたAIciaの未精読分は、2026-12-01までに全件の確認とSkill化を完了しました。この追加時点ではローカル導入は行っていません。
 
