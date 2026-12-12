@@ -356,3 +356,7 @@ LolugLiLhHsの動画本体・日本語自動字幕・メタデータを取得し
 ## 2026-12-03 可逆な開発ワークフロー
 
 IQ7lDefJLtkの動画本体・メタデータ・日本語自動字幕を取得し、0〜2440秒・949行を全文精読。reversible-development-workflowを追加。症状と原因仮説、技術検証と価値の増分、戻せる範囲、Git・テスト・チケットをつなぐ手順に整理。Git revert、Parallel Change、Conventional Commitsの一次資料で補足照合し、共有履歴の破棄や失敗CIの恒常化を推奨しない形へ整理。音声付き全編視聴・映像照合・講演の実装や配備の再現は未実施。全体118 Skills・187出典、全件DRAFT。AIciaの範囲は変更なし。
+
+## 2026-12-12 デザインシステム・フロントエンド設計・テスト・エージェント手順・脆弱性対応
+
+動画以外の出典を`sources/documents.json`へ登録できるよう検証処理を拡張。OPTiMのデザインシステム記事2本、弁護士ドットコムのスライド3本（決定的なフロントエンドアーキテクチャ、Lintの層の再編、カバレッジ100%強制）、nrslib/taktのREADME・CLIリファレンス・ワークフロー文書、コドモンのPHP2Shell振り返り記事の本文を確認。リポジトリ管理者の聴講メモ（登壇者・イベント名の記録なし）と合わせ、design-system-layout-governance、deterministic-frontend-rules、frontend-test-layering、takt-agent-workflow-design、zero-day-preventive-stopを追加。スライドは抽出テキストのみで、発表音声・画像内の図は未確認。Zennのコンテナ・プレゼンテーションパターンの章は有料のため本文を読めず、根拠にしていない。聴講メモのテスト運用・ツールの記述はスライドに出てこないため、メモ由来として区別し、Biome・Oxlint・Testing Library・Playwright・Vitest・MSW・ESLint系の公式文書で仕様を確認した。TAKTの実行、ルール・テスト設定の実プロジェクトでの再現は未実施。全体123 Skills・187動画・8文書（読めなかった1件を除く）、全件DRAFT。
