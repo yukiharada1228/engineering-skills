@@ -38,7 +38,7 @@ GitHub作成後の追加確認:
 
 - privateの公開範囲をAPIで確認。
 - GitHubから一時ディレクトリへ新規cloneし、動画や研究用仮想環境がない状態でvalidationと10個の導入に成功。
-- [GitHub Actionsの初回実行](https://github.com/yukiharada1228/engineering-video-skills/actions/runs/45359104636) は、アカウントの支払い失敗またはspending limitを理由にジョブ開始前に停止。stepsは未実行であり、コードの検証成功・失敗を示すものではない。課金設定の変更は行っていない。
+- [GitHub Actionsの初回実行](https://github.com/yukiharada1228/engineering-skills/actions/runs/45359104636) は、アカウントの支払い失敗またはspending limitを理由にジョブ開始前に停止。stepsは未実行であり、コードの検証成功・失敗を示すものではない。課金設定の変更は行っていない。
 
 ## 2026-11-27 新規4本
 
@@ -66,7 +66,7 @@ React/Next.js/SWRの一次資料と実行境界・キャッシュAPIを照合。
 
 ## 2026-11-30 npx skills導入
 
-skills CLI 1.9.1でGitHubのprivateリポジトリを直接指定し、`--list`で32個の検出を確認。一時プロジェクトで `npx --yes skills add yukiharada1228/engineering-video-skills --skill '*' --agent codex --copy --yes` が終了コード0。導入された全32 Skillsのファイルと同梱参照がリポジトリとバイト単位で一致することを確認。既存のユーザー領域は変更していない。READMEへ導入・認証・選択・スコープの手順を追加。
+skills CLI 1.9.1でGitHubのprivateリポジトリを直接指定し、`--list`で32個の検出を確認。一時プロジェクトで `npx --yes skills add yukiharada1228/engineering-skills --skill '*' --agent codex --copy --yes` が終了コード0。導入された全32 Skillsのファイルと同梱参照がリポジトリとバイト単位で一致することを確認。既存のユーザー領域は変更していない。READMEへ導入・認証・選択・スコープの手順を追加。
 
 ## 2026-11-30 AIcia第22〜24回
 
