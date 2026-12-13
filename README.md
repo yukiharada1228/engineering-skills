@@ -1,10 +1,10 @@
 # Engineering Skills
 
-日本語の技術・プレゼン動画26本に基づく23個のAgent Skillsに、AIcia Solid Projectの数学・機械学習11再生リストを追加しています。独自に再構成した資料であり、登壇者による公式・監修済みのSkillsではありません。
+日本語の技術・プレゼン動画26本に基づく23個のAgent Skills、AIcia Solid Projectの数学・機械学習11再生リストに基づく95個、記事・スライド・聴講メモなど動画以外の資料に基づく5個を加えた全123個です。独自に再構成した資料であり、登壇者・著者による公式・監修済みのSkillsではありません。
 
 **現在は全123個ともDRAFTです。** 前回の12本は字幕を読み、代表映像を確認しました。2026-11-25にユーザーから字幕中心の確認でよいとの了承があり、音声付き全編視聴を必須の完了条件から外しました。実施していない視聴を実施済みとは記録しません。
 
-AIcia追加分は11リスト・延べ196本、重複を除いて161本・約67時間です。**全161本の字幕全文を精読し、95個のSkillへ整理しました。今回依頼された範囲のSkill化は完了しています。** 既存23個と合わせて全118個です。動画本体と日本語字幕も全161本取得済みです。
+AIcia追加分は11リスト・延べ196本、重複を除いて161本・約67時間です。**全161本の字幕全文を精読し、95個のSkillへ整理しました。今回依頼された範囲のSkill化は完了しています。** 動画由来の23個と合わせて118個で、動画以外の資料に基づく5個（デザインシステム、フロントエンドのルールとテスト、TAKT、ゼロデイ対応）が加わり全123個です。動画本体と日本語字幕も全161本取得済みです。
 
 [動画ごとのSkill対応と監査結果](docs/AICIA_COVERAGE.md)、[再生リスト一覧](docs/AICIA_PLAYLISTS.md)、[確認記録](docs/REVIEW_STATUS.md)から出典と確認範囲を辿れます。全件DRAFTを維持し、音声付き全編視聴・全図表の照合・各モデルの学習性能の再現を完了したとはしていません。
 
@@ -16,13 +16,13 @@ Node.js / npmとGitがあれば導入できます。publicリポジトリのた�
 
 ```sh
 # 利用可能なSkillを表示（インストールしない）
-npx skills add yukiharada1228/engineering-video-skills --list
+npx skills add yukiharada1228/engineering-skills --list
 
 # 必要なSkillをCodexのユーザー領域へ導入
-npx skills add yukiharada1228/engineering-video-skills --skill presentation-story-rehearsal -a codex -g
+npx skills add yukiharada1228/engineering-skills --skill presentation-story-rehearsal -a codex -g
 
 # 全123個をCodexへ導入（全件DRAFT）
-npx skills add yukiharada1228/engineering-video-skills --skill '*' -a codex -g
+npx skills add yukiharada1228/engineering-skills --skill '*' -a codex -g
 ```
 
 `-g`を外すと実行したプロジェクトへ導入します。別のエージェントは `-a claude-code` 等を指定できます。対話なしで実行する場合は `-y`、リンクではなくファイルをコピーする場合は `--copy` を加えます。`'*'` はシェルで展開されないよう引用符で囲みます。

@@ -179,7 +179,7 @@ def catalog(playlists,videos):
         '- [最適輸送による分布の距離の点検](../skills/optimal-transport-distance-check/SKILL.md): 生成モデル第17回。',
         '- [Wasserstein criticの学習の点検](../skills/wasserstein-critic-training-check/SKILL.md): 生成モデル第18回。',
         '', 'いずれもDRAFT。字幕の確認範囲・代表映像の有無・独自補足は各referenceに記録した。',
-        '', '```sh',"npx skills add yukiharada1228/engineering-video-skills --skill factor-analysis-vs-pca",
+        '', '```sh',"npx skills add yukiharada1228/engineering-skills --skill factor-analysis-vs-pca",
         'python3 scripts/playlists.py merge','python3 scripts/playlists.py report','python3 scripts/playlists.py catalog','```','']
     for number,playlist in enumerate(playlists,1):
         entries=playlist['entries']
