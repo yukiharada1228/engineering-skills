@@ -360,3 +360,11 @@ IQ7lDefJLtkの動画本体・メタデータ・日本語自動字幕を取得し
 ## 2026-12-12 デザインシステム・フロントエンド設計・テスト・エージェント手順・脆弱性対応
 
 動画以外の出典を`sources/documents.json`へ登録できるよう検証処理を拡張。OPTiMのデザインシステム記事2本、弁護士ドットコムのスライド3本（決定的なフロントエンドアーキテクチャ、Lintの層の再編、カバレッジ100%強制）、nrslib/taktのREADME・CLIリファレンス・ワークフロー文書、コドモンのPHP2Shell振り返り記事の本文を確認。リポジトリ管理者の聴講メモ（登壇者・イベント名の記録なし）と合わせ、design-system-layout-governance、deterministic-frontend-rules、frontend-test-layering、takt-agent-workflow-design、zero-day-preventive-stopを追加。スライドは抽出テキストのみで、発表音声・画像内の図は未確認。Zennのコンテナ・プレゼンテーションパターンの章は有料のため本文を読めず、根拠にしていない。聴講メモのテスト運用・ツールの記述はスライドに出てこないため、メモ由来として区別し、Biome・Oxlint・Testing Library・Playwright・Vitest・MSW・ESLint系の公式文書で仕様を確認した。TAKTの実行、ルール・テスト設定の実プロジェクトでの再現は未実施。全体123 Skills・187動画・8文書（読めなかった1件を除く）、全件DRAFT。
+
+## 2026-12-15 徳丸浩のウェブセキュリティ講座
+
+@websecstudyの15再生リスト（延べ79本・重複除外63本）を登録。日本語自動字幕・メタデータを取得できた48本・約17.8時間・19,918行の字幕全文を精読し、48本の出典メモを作成。動画本体は取得せず、音声付き全編視聴・映像照合は未実施。15本は取得時に非公開（13本）・ガイドライン違反で削除（1本）・配信予定（1本）のため取得できず、`status: unavailable`として記録し、Skillの根拠にしていない。
+
+19個のSkill（manual-web-vulnerability-assessment、open-redirect-review、check-then-act-race-fix、account-update-authorization-check、platform-scan-triage、session-cookie-transport-check、dns-rebinding-defense、published-vulnerability-impact-check、http-smuggling-cache-poisoning-review、known-vulnerability-root-cause-debugging、untrusted-deserialization-review、web-password-protection、ec-card-data-protection、xss-defense-review、csrf-defense-selection、security-header-evaluation、ambient-identity-auth-review、phishing-aware-auth-design、inherited-web-code-pitfall-review）を追加。CORSの2本はcors-diagnosisへ、診断員Q&Aはlocal-app-security-testingへ追記。試験の告知・例題、実習環境導入、雑談の5本はSkill化せず、関連Skillの補足資料として紐付けた。
+
+動画時点の情報を現行の一次資料で補正した主な点: Nessus Essentialsの条件（5 IP・非商用等）、OWASP CSRF Cheat Sheet（署名付きdouble submit、Fetch Metadata）、X-XSS-Protectionの非推奨、ChromeのPrivate Network AccessからLocal Network Accessへの移行、RFC 9110〜9113、Xdebug 3、PHP 8の比較・password_hashの既定、NIST SP 800-63B-4、クレジットカード・セキュリティガイドライン6.x、PCI DSS v4.0.1の決済ページ要件。読解はグループごとに並行して行い、統合時に出典メモとreferenceの一致、時刻リンク、重複・相互参照を確認した。実アプリでの再現・診断は未実施。全体142 Skills、全件DRAFT。

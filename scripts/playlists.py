@@ -76,7 +76,7 @@ def catalog(playlists,videos):
     selected=[v for v in videos if v.get('playlist_ids')]
     def count(key):return sum(bool(v.get('review',{}).get(key)) for v in selected)
     reviewed=sum(v.get('review',{}).get('caption_analysis')=='reviewed' for v in selected)
-    lines=['# AIcia Solid Project 追加記録','',
+    lines=['# 再生リスト追加記録','',
         f"{datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).isoformat(timespec='seconds')}時点のmanifestから生成したスナップショット。最新のローカル取得状況は`python3 scripts/playlists.py merge`の後に`report`で確認する。",
         '',f"{len(playlists)}再生リスト、延べ{sum(len(p['entries']) for p in playlists)}本、重複除外{len(selected)}本。実メタデータの総尺は約{sum(v.get('duration') or 0 for v in selected)/3600:.2f}時間。",
         f"日本語字幕取得: {count('automatic_japanese_captions_downloaded')}/{len(selected)}。本体取得: {count('media_downloaded')}/{len(selected)}。字幕精読: {reviewed}/{len(selected)}。",

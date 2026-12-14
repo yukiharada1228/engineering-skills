@@ -1262,5 +1262,614 @@
         "availability": null
       }
     ]
+  },
+  {
+    "id": "PLWiFLcGkQgLzxPw23mQniahM_kPH_EsVH",
+    "url": "https://www.youtube.com/playlist?list=PLWiFLcGkQgLzxPw23mQniahM_kPH_EsVH",
+    "requested_topic": "ウェブセキュリティ",
+    "requested_speaker": "徳丸浩",
+    "title": "Bad Todoで脆弱性診断実習",
+    "entries": [
+      {
+        "id": "aXNhsQbeJec",
+        "title": "Bad Todoで、いちばん簡単なSQLインジェクションを試してみた",
+        "duration": 1117.0,
+        "availability": null
+      },
+      {
+        "id": "ZpJZdJP6ngk",
+        "title": "Packed with vulnerabilities - Installing the scam app Bad Todo on Windows 10",
+        "duration": 908.0,
+        "availability": null
+      },
+      {
+        "id": "bVzZVw5U29Y",
+        "title": "The app \"Bad Todo,\" riddled with vulnerabilities, is now publicly revealed.",
+        "duration": 3682.0,
+        "availability": null
+      },
+      {
+        "id": "8MopUnF7pUw",
+        "title": "Bad Todoツアー～Bad Todoの機能を一通り試す～",
+        "duration": 1570.0,
+        "availability": null
+      },
+      {
+        "id": "gtt8UtFukYc",
+        "title": "Performing a Vulnerability Assessment for Open Redirects in Bad Todo (Spoiler Alert)",
+        "duration": 1222.0,
+        "availability": null
+      }
+    ]
+  },
+  {
+    "id": "PLWiFLcGkQgLwBixm0dRosyiJbe3FCoD9t",
+    "url": "https://www.youtube.com/playlist?list=PLWiFLcGkQgLwBixm0dRosyiJbe3FCoD9t",
+    "requested_topic": "ウェブセキュリティ",
+    "requested_speaker": "徳丸浩",
+    "title": "DNSリバインディング",
+    "entries": [
+      {
+        "id": "s4EZgsfftL8",
+        "title": "DNSリバインディング(DNS Rebinding)入門",
+        "duration": 808.0,
+        "availability": null
+      },
+      {
+        "id": "o3IbELB08_E",
+        "title": "How to deal with DNS rebinding (threat edition)",
+        "duration": 950.0,
+        "availability": null
+      },
+      {
+        "id": "gjWo2OYBYf8",
+        "title": "DNSリバインディングにどう立ち向かうべきか（対策編）",
+        "duration": 871.0,
+        "availability": null
+      }
+    ]
+  },
+  {
+    "id": "PLWiFLcGkQgLw7Uu1IrMqXO84PduryFB76",
+    "url": "https://www.youtube.com/playlist?list=PLWiFLcGkQgLw7Uu1IrMqXO84PduryFB76",
+    "requested_topic": "ウェブセキュリティ",
+    "requested_speaker": "徳丸浩",
+    "title": "WordPressのセキュリティ",
+    "entries": [
+      {
+        "id": "Vq0fpWhRThk",
+        "title": "脆弱なWordPressを脆弱性実習環境用に徳丸本VMにインストールする",
+        "duration": 412.0,
+        "availability": null
+      },
+      {
+        "id": "32iZDXbYl6k",
+        "title": "WordPressプラグインの脆弱性をVisual Studio Codeで解析しよう",
+        "duration": 711.0,
+        "availability": null
+      },
+      {
+        "id": "Ys56eHNmXTg",
+        "title": "WordPressの脆弱性をVisual Studio Codeで解析しよう",
+        "duration": 622.0,
+        "availability": null
+      }
+    ]
+  },
+  {
+    "id": "PLWiFLcGkQgLxlVpAwWzZyiEQZAEtjYxaE",
+    "url": "https://www.youtube.com/playlist?list=PLWiFLcGkQgLxlVpAwWzZyiEQZAEtjYxaE",
+    "requested_topic": "ウェブセキュリティ",
+    "requested_speaker": "徳丸浩",
+    "title": "中間者攻撃(MITM)",
+    "entries": [
+      {
+        "id": "k0xBCjWPqcU",
+        "title": "We tested whether a fake Wi-Fi access point could actually steal passwords",
+        "duration": 1030.0,
+        "availability": null
+      },
+      {
+        "id": "GP1eEit1quY",
+        "title": "Why cookies can be tampered with even with Always-On SSL",
+        "duration": 915.0,
+        "availability": null
+      },
+      {
+        "id": "yXNOJE9kGK8",
+        "title": "TCP/IPを理解している人ほど間違いやすい 常時SSLでもCookieのSecure属性が必要な理由",
+        "duration": 612.0,
+        "availability": null
+      },
+      {
+        "id": "fpdQAEjgxOc",
+        "title": "（取得不可）",
+        "duration": null,
+        "availability": null
+      }
+    ]
+  },
+  {
+    "id": "PLWiFLcGkQgLzax6ThnKxHqoZXW5IW9QMn",
+    "url": "https://www.youtube.com/playlist?list=PLWiFLcGkQgLzax6ThnKxHqoZXW5IW9QMn",
+    "requested_topic": "ウェブセキュリティ",
+    "requested_speaker": "徳丸浩",
+    "title": "ライブ",
+    "entries": [
+      {
+        "id": "747evh4mlRI",
+        "title": "The reason why i-mode could not develop further due to security restrictions.",
+        "duration": 3676.0,
+        "availability": null
+      },
+      {
+        "id": "ylfDiAyzJXs",
+        "title": "（取得不可）",
+        "duration": null,
+        "availability": null
+      },
+      {
+        "id": "IL5Im3mzz1o",
+        "title": "Commenting on the OWASP CSRF Protection Cheat Sheet",
+        "duration": 2751.0,
+        "availability": null
+      },
+      {
+        "id": "xqcEiXd90aM",
+        "title": "Teratailの質問を見ながらだらだら配信するよ",
+        "duration": null,
+        "availability": null
+      },
+      {
+        "id": "9s3k4TK72sY",
+        "title": "10月20日18:00～ライブ",
+        "duration": 2786.0,
+        "availability": null
+      },
+      {
+        "id": "JuEzVi3Xp6s",
+        "title": "『誰一人取り残さない、人にやさしいデジタル化』実現のカギ～『人にやさしいセキュリティ』を考える～",
+        "duration": 3950.0,
+        "availability": null
+      },
+      {
+        "id": "XgUie6yvOuE",
+        "title": "レンタルサーバーにクレジットカード情報を保存できるかについての独り言",
+        "duration": 1789.0,
+        "availability": null
+      },
+      {
+        "id": "aa9RILidGes",
+        "title": "A monologue on employment as a security engineer for those with no experience in the industry (ma...",
+        "duration": 3131.0,
+        "availability": null
+      },
+      {
+        "id": "LvmttQW4LLI",
+        "title": "（取得不可）",
+        "duration": null,
+        "availability": null
+      },
+      {
+        "id": "rEAEUJ1oDjA",
+        "title": "Comment on the top articles in a Google search for \"Cross-site scripting countermeasures\"",
+        "duration": 3439.0,
+        "availability": null
+      },
+      {
+        "id": "60hcLvkRmBI",
+        "title": "（取得不可）",
+        "duration": null,
+        "availability": null
+      },
+      {
+        "id": "8Ta-IQjGB64",
+        "title": "お昼休みにQiitaの記事を見ながらだらだらライブ配信するよ",
+        "duration": 1518.0,
+        "availability": null
+      },
+      {
+        "id": "vFVc_lzf-rA",
+        "title": "Teratailの質問を見ながらだらだら配信するよ",
+        "duration": 989.0,
+        "availability": null
+      },
+      {
+        "id": "CV4ooXEG2P8",
+        "title": "Looking Back at 2007: When People Said \"Avoid PHP\"",
+        "duration": 4860.0,
+        "availability": null
+      },
+      {
+        "id": "bVzZVw5U29Y",
+        "title": "The app \"Bad Todo,\" riddled with vulnerabilities, is now publicly revealed.",
+        "duration": 3682.0,
+        "availability": null
+      },
+      {
+        "id": "NRaU_dRvncQ",
+        "title": "How much more secure can HTTP response headers make things?",
+        "duration": 3758.0,
+        "availability": null
+      }
+    ]
+  },
+  {
+    "id": "PLWiFLcGkQgLxWcxiLnwfXNsOJw1ENi0vm",
+    "url": "https://www.youtube.com/playlist?list=PLWiFLcGkQgLxWcxiLnwfXNsOJw1ENi0vm",
+    "requested_topic": "ウェブセキュリティ",
+    "requested_speaker": "徳丸浩",
+    "title": "徳丸試験",
+    "entries": [
+      {
+        "id": "wVV92iKB2zs",
+        "title": "「ウェブ・セキュリティ実務知識試験」ベーター試験開始にあたり吉政忠志x徳丸浩バーチャル対談を実施いたしました。",
+        "duration": 387.0,
+        "availability": null
+      },
+      {
+        "id": "LMJSU9OlpRo",
+        "title": "ウェブセキュリティ基礎試験予行問題集",
+        "duration": 535.0,
+        "availability": null
+      },
+      {
+        "id": "Fp-TpV7suuU",
+        "title": "ウェブセキュリティ基礎試験開始にあたり吉政忠志x徳丸浩バーチャル対談",
+        "duration": 401.0,
+        "availability": null
+      }
+    ]
+  },
+  {
+    "id": "PLWiFLcGkQgLx8lbno3zZEinqu5C19hwET",
+    "url": "https://www.youtube.com/playlist?list=PLWiFLcGkQgLx8lbno3zZEinqu5C19hwET",
+    "requested_topic": "ウェブセキュリティ",
+    "requested_speaker": "徳丸浩",
+    "title": "Cookieにまつわるセキュリティ",
+    "entries": [
+      {
+        "id": "4JREwhSC2dQ",
+        "title": "クロスサイトスクリプティング(XSS)対策としてCookieのHttpOnly属性でどこまで安全になるのか",
+        "duration": 820.0,
+        "availability": null
+      },
+      {
+        "id": "yXNOJE9kGK8",
+        "title": "TCP/IPを理解している人ほど間違いやすい 常時SSLでもCookieのSecure属性が必要な理由",
+        "duration": 612.0,
+        "availability": null
+      },
+      {
+        "id": "GP1eEit1quY",
+        "title": "Why cookies can be tampered with even with Always-On SSL",
+        "duration": 915.0,
+        "availability": null
+      },
+      {
+        "id": "yBcnonX8Eak",
+        "title": "Understanding CORS Today",
+        "duration": 1076.0,
+        "availability": null
+      },
+      {
+        "id": "ryztmcFf01Y",
+        "title": "Understand the principles of CORS and use it correctly",
+        "duration": 896.0,
+        "availability": null
+      },
+      {
+        "id": "t23FHC5hRDk",
+        "title": "（取得不可）",
+        "duration": null,
+        "availability": null
+      },
+      {
+        "id": "IL5Im3mzz1o",
+        "title": "Commenting on the OWASP CSRF Protection Cheat Sheet",
+        "duration": 2751.0,
+        "availability": null
+      }
+    ]
+  },
+  {
+    "id": "PLWiFLcGkQgLwlMMAmRwSZGnh2gl-kG4T7",
+    "url": "https://www.youtube.com/playlist?list=PLWiFLcGkQgLwlMMAmRwSZGnh2gl-kG4T7",
+    "requested_topic": "ウェブセキュリティ",
+    "requested_speaker": "徳丸浩",
+    "title": "ウェブ・セキュリティ基礎試験",
+    "entries": [
+      {
+        "id": "Fp-TpV7suuU",
+        "title": "ウェブセキュリティ基礎試験開始にあたり吉政忠志x徳丸浩バーチャル対談",
+        "duration": 401.0,
+        "availability": null
+      },
+      {
+        "id": "LMJSU9OlpRo",
+        "title": "ウェブセキュリティ基礎試験予行問題集",
+        "duration": 535.0,
+        "availability": null
+      }
+    ]
+  },
+  {
+    "id": "PLWiFLcGkQgLzLBM4bvlLJTbFV70GMx6H7",
+    "url": "https://www.youtube.com/playlist?list=PLWiFLcGkQgLzLBM4bvlLJTbFV70GMx6H7",
+    "requested_topic": "ウェブセキュリティ",
+    "requested_speaker": "徳丸浩",
+    "title": "ウェブサイトにおけるパスワード保護の重用性",
+    "entries": [
+      {
+        "id": "p_2tiP0qclQ",
+        "title": "A Beginner's Guide to Password Protection for Websites - The Current State of Password Attacks on...",
+        "duration": 515.0,
+        "availability": null
+      },
+      {
+        "id": "D2ZK2z7hCj8",
+        "title": "超入門：ウェブサイトのパスワード保護～ウェブサイトのパスワード管理に対する誤解～",
+        "duration": 630.0,
+        "availability": null
+      },
+      {
+        "id": "5jHALFTQ0ow",
+        "title": "Password Protection for Websites: A Beginner's Guide",
+        "duration": 965.0,
+        "availability": null
+      }
+    ]
+  },
+  {
+    "id": "PLWiFLcGkQgLwa1RODTOnvu1HzTlhc7_LY",
+    "url": "https://www.youtube.com/playlist?list=PLWiFLcGkQgLwa1RODTOnvu1HzTlhc7_LY",
+    "requested_topic": "ウェブセキュリティ",
+    "requested_speaker": "徳丸浩",
+    "title": "PHPの脆弱性CVE-2018-17082を巡る冒険",
+    "entries": [
+      {
+        "id": "-JbTCJIuxxQ",
+        "title": "脆弱性診断: CVE-2018-17082を用いてPHPのバージョンを特定する",
+        "duration": 741.0,
+        "availability": null
+      },
+      {
+        "id": "VUBR1rVAquw",
+        "title": "An Introduction to HTTP Request Smuggling (HRS) through CVE-2018-17082",
+        "duration": 392.0,
+        "availability": null
+      },
+      {
+        "id": "jhyB5bcrdyo",
+        "title": "CVE-2018-17082に学ぶHTTPキャッシュ汚染攻撃",
+        "duration": 696.0,
+        "availability": null
+      },
+      {
+        "id": "jhyB5bcrdyo",
+        "title": "CVE-2018-17082に学ぶHTTPキャッシュ汚染攻撃",
+        "duration": 696.0,
+        "availability": null
+      }
+    ]
+  },
+  {
+    "id": "PLWiFLcGkQgLyTqLuCZH-x8Udwtpo6VHkQ",
+    "url": "https://www.youtube.com/playlist?list=PLWiFLcGkQgLyTqLuCZH-x8Udwtpo6VHkQ",
+    "requested_topic": "ウェブセキュリティ",
+    "requested_speaker": "徳丸浩",
+    "title": "Nessus Essentialsでプラットフォーム脆弱性診断を学ぼう",
+    "entries": [
+      {
+        "id": "SegCYc4_21U",
+        "title": "Nessusの無料版(Nessus Essentials)をインストールしてみよう",
+        "duration": 507.0,
+        "availability": null
+      },
+      {
+        "id": "1TDP8Rlsdnc",
+        "title": "初めてのNessus: 徳丸本VMをNessusでプラットフォーム診断してみよう",
+        "duration": 993.0,
+        "availability": null
+      },
+      {
+        "id": "VrP9B8tdW0g",
+        "title": "Nessus Essentialsのクレデンシャルスキャンによりパッチ適用状況を確認してみよう",
+        "duration": 446.0,
+        "availability": null
+      }
+    ]
+  },
+  {
+    "id": "PLWiFLcGkQgLzET56FepZ7tgT_QbpkdELU",
+    "url": "https://www.youtube.com/playlist?list=PLWiFLcGkQgLzET56FepZ7tgT_QbpkdELU",
+    "requested_topic": "ウェブセキュリティ",
+    "requested_speaker": "徳丸浩",
+    "title": "クレジットカード情報漏洩手口の動向",
+    "entries": [
+      {
+        "id": "fXVasf_Kyhs",
+        "title": "（取得不可）",
+        "duration": null,
+        "availability": null
+      },
+      {
+        "id": "y7wulJ2whQo",
+        "title": "（取得不可）",
+        "duration": null,
+        "availability": null
+      },
+      {
+        "id": "XNgVeH12dEE",
+        "title": "（取得不可）",
+        "duration": null,
+        "availability": null
+      },
+      {
+        "id": "fYAT9e-RmWk",
+        "title": "（取得不可）",
+        "duration": null,
+        "availability": null
+      },
+      {
+        "id": "NSVGtxAQ5yQ",
+        "title": "（取得不可）",
+        "duration": null,
+        "availability": null
+      },
+      {
+        "id": "Vvgmeu128ak",
+        "title": "（取得不可）",
+        "duration": null,
+        "availability": null
+      },
+      {
+        "id": "BcotMnV-ovc",
+        "title": "視聴者からの質問に答えるよ、カード情報をサイトに保持するサイトは非保持化に逆行?",
+        "duration": 389.0,
+        "availability": null
+      },
+      {
+        "id": "FpCabifwhKg",
+        "title": "（取得不可）",
+        "duration": null,
+        "availability": null
+      },
+      {
+        "id": "oh1gyuqdcH8",
+        "title": "（取得不可）",
+        "duration": null,
+        "availability": null
+      }
+    ]
+  },
+  {
+    "id": "PLWiFLcGkQgLwW2Z2oxXWuKJrZsPm4yeTK",
+    "url": "https://www.youtube.com/playlist?list=PLWiFLcGkQgLwW2Z2oxXWuKJrZsPm4yeTK",
+    "requested_topic": "ウェブセキュリティ",
+    "requested_speaker": "徳丸浩",
+    "title": "PHPのCGIモードにおける脆弱性CVE-2012-1823",
+    "entries": [
+      {
+        "id": "XiIPXQX8RRU",
+        "title": "もっとも悪用されたPHPの脆弱性CVE-2012-1823を検証する",
+        "duration": 548.0,
+        "availability": null
+      }
+    ]
+  },
+  {
+    "id": "PLWiFLcGkQgLyeD3RSzCP5NZbI4Zpz0fSp",
+    "url": "https://www.youtube.com/playlist?list=PLWiFLcGkQgLyeD3RSzCP5NZbI4Zpz0fSp",
+    "requested_topic": "ウェブセキュリティ",
+    "requested_speaker": "徳丸浩",
+    "title": "徳丸本の実習用VMを用いて脆弱性実習",
+    "entries": [
+      {
+        "id": "Vq0fpWhRThk",
+        "title": "脆弱なWordPressを脆弱性実習環境用に徳丸本VMにインストールする",
+        "duration": 412.0,
+        "availability": null
+      },
+      {
+        "id": "Ys56eHNmXTg",
+        "title": "WordPressの脆弱性をVisual Studio Codeで解析しよう",
+        "duration": 622.0,
+        "availability": null
+      },
+      {
+        "id": "32iZDXbYl6k",
+        "title": "WordPressプラグインの脆弱性をVisual Studio Codeで解析しよう",
+        "duration": 711.0,
+        "availability": null
+      },
+      {
+        "id": "fpdQAEjgxOc",
+        "title": "（取得不可）",
+        "duration": null,
+        "availability": null
+      },
+      {
+        "id": "aGS26pW2gY4",
+        "title": "（取得不可）",
+        "duration": null,
+        "availability": null
+      },
+      {
+        "id": "SegCYc4_21U",
+        "title": "Nessusの無料版(Nessus Essentials)をインストールしてみよう",
+        "duration": 507.0,
+        "availability": null
+      },
+      {
+        "id": "1TDP8Rlsdnc",
+        "title": "初めてのNessus: 徳丸本VMをNessusでプラットフォーム診断してみよう",
+        "duration": 993.0,
+        "availability": null
+      },
+      {
+        "id": "VfGrpX3V6j8",
+        "title": "会員登録が混雑するとIDが重複してしまうサイトを作ってみた",
+        "duration": 409.0,
+        "availability": null
+      },
+      {
+        "id": "wAMs2x_Ysa4",
+        "title": "大抵の解説記事に存在するファイル名重複チェック時のTOCTOU競合脆弱性",
+        "duration": 964.0,
+        "availability": null
+      },
+      {
+        "id": "-JbTCJIuxxQ",
+        "title": "脆弱性診断: CVE-2018-17082を用いてPHPのバージョンを特定する",
+        "duration": 741.0,
+        "availability": null
+      },
+      {
+        "id": "1MpNWGLTP1g",
+        "title": "徳丸本VMに1行追加するだけでメールアドレス改ざんの実習環境を作ろう",
+        "duration": 640.0,
+        "availability": null
+      },
+      {
+        "id": "jhyB5bcrdyo",
+        "title": "CVE-2018-17082に学ぶHTTPキャッシュ汚染攻撃",
+        "duration": 696.0,
+        "availability": null
+      },
+      {
+        "id": "4JREwhSC2dQ",
+        "title": "クロスサイトスクリプティング(XSS)対策としてCookieのHttpOnly属性でどこまで安全になるのか",
+        "duration": 820.0,
+        "availability": null
+      },
+      {
+        "id": "07k-7Q2xGzY",
+        "title": "徳丸本実習環境Docker版をWindows10/11に30分で導入する",
+        "duration": 1504.0,
+        "availability": null
+      }
+    ]
+  },
+  {
+    "id": "PLWiFLcGkQgLzwCT3H5B9HprjkxXMjsbBn",
+    "url": "https://www.youtube.com/playlist?list=PLWiFLcGkQgLzwCT3H5B9HprjkxXMjsbBn",
+    "requested_topic": "ウェブセキュリティ",
+    "requested_speaker": "徳丸浩",
+    "title": "安全でないデシリアライゼーションCWE-502",
+    "entries": [
+      {
+        "id": "fwk-aThG6ik",
+        "title": "安全でないデシリアライゼーション入門～基礎編～",
+        "duration": 547.0,
+        "availability": null
+      },
+      {
+        "id": "KwaMa5b9_5E",
+        "title": "安全でないデシリアライゼーション入門～応用編～",
+        "duration": 1097.0,
+        "availability": null
+      }
+    ]
   }
 ]

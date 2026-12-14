@@ -1,11 +1,11 @@
-# AIcia Solid Project 追加記録
+# 再生リスト追加記録
 
-2026-12-01T02:56:27+09:00時点のmanifestから生成したスナップショット。最新のローカル取得状況は`python3 scripts/playlists.py merge`の後に`report`で確認する。
+2026-12-15T00:45:29+09:00時点のmanifestから生成したスナップショット。最新のローカル取得状況は`python3 scripts/playlists.py merge`の後に`report`で確認する。
 
-11再生リスト、延べ196本、重複除外161本。実メタデータの総尺は約67.09時間。
-日本語字幕取得: 161/161。本体取得: 161/161。字幕精読: 161/161。
+26再生リスト、延べ275本、重複除外224本。実メタデータの総尺は約84.91時間。
+日本語字幕取得: 209/224。本体取得: 161/224。字幕精読: 209/224。
 
-登録動画すべての字幕精読を完了。動画ごとのSkillとの対応は[対応監査](AICIA_COVERAGE.md)を参照。元動画・全文字幕はGitに含めない。
+未精読の登録動画が残っている。取得済みは精読済みではなく、タイトルだけからSkillを生成しない。元動画・全文字幕はGitに含めない。
 
 ## 処理する順序
 
@@ -389,4 +389,188 @@ python3 scripts/playlists.py catalog
 | 16 | [【生成モデル】Normalizing Flow - 識別の分布の表現力がボトルネックなのだ【Normalizing Flow】GM vol. 16 #240 #VRアカデミア](https://www.youtube.com/watch?v=-qmjI9wnvyQ) | 取得 | 取得 | [字幕精読](../sources/notes/-qmjI9wnvyQ.md) |
 | 17 | [【生成モデル】最適輸送入門 - 距離を加味した確率分布の比較が KL divergence の限界を打ち破る！【Oitimal Transport】GM vol. 17 #242 #VRアカデミア](https://www.youtube.com/watch?v=pLTt6lTGRCI) | 取得 | 取得 | [字幕精読](../sources/notes/pLTt6lTGRCI.md) |
 | 18 | [【生成モデル】Wasserstein GAN - GAN の学習困難性を打破！ with 最適輸送！【GAN】GM vol. 18 #245 #VRアカデミア](https://www.youtube.com/watch?v=HFpVEoYMwWk) | 取得 | 取得 | [字幕精読](../sources/notes/HFpVEoYMwWk.md) |
+
+## 12. ウェブセキュリティ
+
+[再生リスト](https://www.youtube.com/playlist?list=PLWiFLcGkQgLzxPw23mQniahM_kPH_EsVH) / 5本 / 字幕精読 5本
+
+| 順 | 動画 | 字幕 | 本体 | 内容確認 |
+|---:|---|---|---|---|
+| 1 | [Bad Todoで、いちばん簡単なSQLインジェクションを試してみた](https://www.youtube.com/watch?v=aXNhsQbeJec) | 取得 | 未取得 | [字幕精読](../sources/notes/aXNhsQbeJec.md) |
+| 2 | [脆弱性てんこ盛り～やられアプリBad TodoをWindows10にインストールする](https://www.youtube.com/watch?v=ZpJZdJP6ngk) | 取得 | 未取得 | [字幕精読](../sources/notes/ZpJZdJP6ngk.md) |
+| 3 | [脆弱性てんこ盛り やられアプリ Bad Todo 公開の儀](https://www.youtube.com/watch?v=bVzZVw5U29Y) | 取得 | 未取得 | [字幕精読](../sources/notes/bVzZVw5U29Y.md) |
+| 4 | [Bad Todoツアー～Bad Todoの機能を一通り試す～](https://www.youtube.com/watch?v=8MopUnF7pUw) | 取得 | 未取得 | [字幕精読](../sources/notes/8MopUnF7pUw.md) |
+| 5 | [Bad Todoでオープンリダイレクトを脆弱性診断してみよう（ネタバレ注意）](https://www.youtube.com/watch?v=gtt8UtFukYc) | 取得 | 未取得 | [字幕精読](../sources/notes/gtt8UtFukYc.md) |
+
+## 13. ウェブセキュリティ
+
+[再生リスト](https://www.youtube.com/playlist?list=PLWiFLcGkQgLwBixm0dRosyiJbe3FCoD9t) / 3本 / 字幕精読 3本
+
+| 順 | 動画 | 字幕 | 本体 | 内容確認 |
+|---:|---|---|---|---|
+| 1 | [DNSリバインディング(DNS Rebinding)入門](https://www.youtube.com/watch?v=s4EZgsfftL8) | 取得 | 未取得 | [字幕精読](../sources/notes/s4EZgsfftL8.md) |
+| 2 | [DNSリバインディングにどう立ち向かうべきか（脅威編）](https://www.youtube.com/watch?v=o3IbELB08_E) | 取得 | 未取得 | [字幕精読](../sources/notes/o3IbELB08_E.md) |
+| 3 | [DNSリバインディングにどう立ち向かうべきか（対策編）](https://www.youtube.com/watch?v=gjWo2OYBYf8) | 取得 | 未取得 | [字幕精読](../sources/notes/gjWo2OYBYf8.md) |
+
+## 14. ウェブセキュリティ
+
+[再生リスト](https://www.youtube.com/playlist?list=PLWiFLcGkQgLw7Uu1IrMqXO84PduryFB76) / 3本 / 字幕精読 3本
+
+| 順 | 動画 | 字幕 | 本体 | 内容確認 |
+|---:|---|---|---|---|
+| 1 | [脆弱なWordPressを脆弱性実習環境用に徳丸本VMにインストールする](https://www.youtube.com/watch?v=Vq0fpWhRThk) | 取得 | 未取得 | [字幕精読](../sources/notes/Vq0fpWhRThk.md) |
+| 2 | [WordPressプラグインの脆弱性をVisual Studio Codeで解析しよう](https://www.youtube.com/watch?v=32iZDXbYl6k) | 取得 | 未取得 | [字幕精読](../sources/notes/32iZDXbYl6k.md) |
+| 3 | [WordPressの脆弱性をVisual Studio Codeで解析しよう](https://www.youtube.com/watch?v=Ys56eHNmXTg) | 取得 | 未取得 | [字幕精読](../sources/notes/Ys56eHNmXTg.md) |
+
+## 15. ウェブセキュリティ
+
+[再生リスト](https://www.youtube.com/playlist?list=PLWiFLcGkQgLxlVpAwWzZyiEQZAEtjYxaE) / 4本 / 字幕精読 3本
+
+| 順 | 動画 | 字幕 | 本体 | 内容確認 |
+|---:|---|---|---|---|
+| 1 | [偽Wi-Fiアクセスポイントで本当にパスワードは盗聴できるか試してみた](https://www.youtube.com/watch?v=k0xBCjWPqcU) | 取得 | 未取得 | [字幕精読](../sources/notes/k0xBCjWPqcU.md) |
+| 2 | [常時SSLでもCookieの改ざんはできるワケ](https://www.youtube.com/watch?v=GP1eEit1quY) | 取得 | 未取得 | [字幕精読](../sources/notes/GP1eEit1quY.md) |
+| 3 | [TCP/IPを理解している人ほど間違いやすい 常時SSLでもCookieのSecure属性が必要な理由](https://www.youtube.com/watch?v=yXNOJE9kGK8) | 取得 | 未取得 | [字幕精読](../sources/notes/yXNOJE9kGK8.md) |
+| 4 | [（取得不可: 非公開）](https://www.youtube.com/watch?v=fpdQAEjgxOc) | 未取得 | 未取得 | 未精読 |
+
+## 16. ウェブセキュリティ
+
+[再生リスト](https://www.youtube.com/playlist?list=PLWiFLcGkQgLzax6ThnKxHqoZXW5IW9QMn) / 16本 / 字幕精読 12本
+
+| 順 | 動画 | 字幕 | 本体 | 内容確認 |
+|---:|---|---|---|---|
+| 1 | [セキュリティの制約でiモードが発展できなかった理由（わけ）](https://www.youtube.com/watch?v=747evh4mlRI) | 取得 | 未取得 | [字幕精読](../sources/notes/747evh4mlRI.md) |
+| 2 | [（取得不可: 非公開）](https://www.youtube.com/watch?v=ylfDiAyzJXs) | 未取得 | 未取得 | 未精読 |
+| 3 | [OWASP CSRF防御チートシートにツッコミをいれる](https://www.youtube.com/watch?v=IL5Im3mzz1o) | 取得 | 未取得 | [字幕精読](../sources/notes/IL5Im3mzz1o.md) |
+| 4 | [Teratailの質問を見ながらだらだら配信するよ](https://www.youtube.com/watch?v=xqcEiXd90aM) | 未取得 | 未取得 | 未精読 |
+| 5 | [10月20日18:00～ライブ](https://www.youtube.com/watch?v=9s3k4TK72sY) | 取得 | 未取得 | [字幕精読](../sources/notes/9s3k4TK72sY.md) |
+| 6 | [『誰一人取り残さない、人にやさしいデジタル化』実現のカギ～『人にやさしいセキュリティ』を考える～](https://www.youtube.com/watch?v=JuEzVi3Xp6s) | 取得 | 未取得 | [字幕精読](../sources/notes/JuEzVi3Xp6s.md) |
+| 7 | [レンタルサーバーにクレジットカード情報を保存できるかについての独り言](https://www.youtube.com/watch?v=XgUie6yvOuE) | 取得 | 未取得 | [字幕精読](../sources/notes/XgUie6yvOuE.md) |
+| 8 | [業界未経験者のセキュリティエンジニア就職に関する独り言（主に脆弱性診断員、Q&Aタイムあり）](https://www.youtube.com/watch?v=aa9RILidGes) | 取得 | 未取得 | [字幕精読](../sources/notes/aa9RILidGes.md) |
+| 9 | [（取得不可: 非公開）](https://www.youtube.com/watch?v=LvmttQW4LLI) | 未取得 | 未取得 | 未精読 |
+| 10 | [『クロスサイトスクリプティング対策』でGoogle検索した上位記事にツッコミを入れる](https://www.youtube.com/watch?v=rEAEUJ1oDjA) | 取得 | 未取得 | [字幕精読](../sources/notes/rEAEUJ1oDjA.md) |
+| 11 | [（取得不可: 非公開）](https://www.youtube.com/watch?v=60hcLvkRmBI) | 未取得 | 未取得 | 未精読 |
+| 12 | [お昼休みにQiitaの記事を見ながらだらだらライブ配信するよ](https://www.youtube.com/watch?v=8Ta-IQjGB64) | 取得 | 未取得 | [字幕精読](../sources/notes/8Ta-IQjGB64.md) |
+| 13 | [Teratailの質問を見ながらだらだら配信するよ](https://www.youtube.com/watch?v=vFVc_lzf-rA) | 取得 | 未取得 | [字幕精読](../sources/notes/vFVc_lzf-rA.md) |
+| 14 | [2007年「例えば、PHPを避ける」と言われてしまった当時を懐かしむ](https://www.youtube.com/watch?v=CV4ooXEG2P8) | 取得 | 未取得 | [字幕精読](../sources/notes/CV4ooXEG2P8.md) |
+| 15 | [脆弱性てんこ盛り やられアプリ Bad Todo 公開の儀](https://www.youtube.com/watch?v=bVzZVw5U29Y) | 取得 | 未取得 | [字幕精読](../sources/notes/bVzZVw5U29Y.md) |
+| 16 | [セキュリティのHTTPレスポンスヘッダでどれくらい安全になる?](https://www.youtube.com/watch?v=NRaU_dRvncQ) | 取得 | 未取得 | [字幕精読](../sources/notes/NRaU_dRvncQ.md) |
+
+## 17. ウェブセキュリティ
+
+[再生リスト](https://www.youtube.com/playlist?list=PLWiFLcGkQgLxWcxiLnwfXNsOJw1ENi0vm) / 3本 / 字幕精読 3本
+
+| 順 | 動画 | 字幕 | 本体 | 内容確認 |
+|---:|---|---|---|---|
+| 1 | [「ウェブ・セキュリティ実務知識試験」ベーター試験開始にあたり吉政忠志x徳丸浩バーチャル対談を実施いたしました。](https://www.youtube.com/watch?v=wVV92iKB2zs) | 取得 | 未取得 | [字幕精読](../sources/notes/wVV92iKB2zs.md) |
+| 2 | [ウェブセキュリティ基礎試験予行問題集](https://www.youtube.com/watch?v=LMJSU9OlpRo) | 取得 | 未取得 | [字幕精読](../sources/notes/LMJSU9OlpRo.md) |
+| 3 | [ウェブセキュリティ基礎試験開始にあたり吉政忠志x徳丸浩バーチャル対談](https://www.youtube.com/watch?v=Fp-TpV7suuU) | 取得 | 未取得 | [字幕精読](../sources/notes/Fp-TpV7suuU.md) |
+
+## 18. ウェブセキュリティ
+
+[再生リスト](https://www.youtube.com/playlist?list=PLWiFLcGkQgLx8lbno3zZEinqu5C19hwET) / 7本 / 字幕精読 6本
+
+| 順 | 動画 | 字幕 | 本体 | 内容確認 |
+|---:|---|---|---|---|
+| 1 | [クロスサイトスクリプティング(XSS)対策としてCookieのHttpOnly属性でどこまで安全になるのか](https://www.youtube.com/watch?v=4JREwhSC2dQ) | 取得 | 未取得 | [字幕精読](../sources/notes/4JREwhSC2dQ.md) |
+| 2 | [TCP/IPを理解している人ほど間違いやすい 常時SSLでもCookieのSecure属性が必要な理由](https://www.youtube.com/watch?v=yXNOJE9kGK8) | 取得 | 未取得 | [字幕精読](../sources/notes/yXNOJE9kGK8.md) |
+| 3 | [常時SSLでもCookieの改ざんはできるワケ](https://www.youtube.com/watch?v=GP1eEit1quY) | 取得 | 未取得 | [字幕精読](../sources/notes/GP1eEit1quY.md) |
+| 4 | [今日こそ理解するCORS](https://www.youtube.com/watch?v=yBcnonX8Eak) | 取得 | 未取得 | [字幕精読](../sources/notes/yBcnonX8Eak.md) |
+| 5 | [CORSの原理を知って正しく使おう](https://www.youtube.com/watch?v=ryztmcFf01Y) | 取得 | 未取得 | [字幕精読](../sources/notes/ryztmcFf01Y.md) |
+| 6 | [（取得不可: 非公開）](https://www.youtube.com/watch?v=t23FHC5hRDk) | 未取得 | 未取得 | 未精読 |
+| 7 | [OWASP CSRF防御チートシートにツッコミをいれる](https://www.youtube.com/watch?v=IL5Im3mzz1o) | 取得 | 未取得 | [字幕精読](../sources/notes/IL5Im3mzz1o.md) |
+
+## 19. ウェブセキュリティ
+
+[再生リスト](https://www.youtube.com/playlist?list=PLWiFLcGkQgLwlMMAmRwSZGnh2gl-kG4T7) / 2本 / 字幕精読 2本
+
+| 順 | 動画 | 字幕 | 本体 | 内容確認 |
+|---:|---|---|---|---|
+| 1 | [ウェブセキュリティ基礎試験開始にあたり吉政忠志x徳丸浩バーチャル対談](https://www.youtube.com/watch?v=Fp-TpV7suuU) | 取得 | 未取得 | [字幕精読](../sources/notes/Fp-TpV7suuU.md) |
+| 2 | [ウェブセキュリティ基礎試験予行問題集](https://www.youtube.com/watch?v=LMJSU9OlpRo) | 取得 | 未取得 | [字幕精読](../sources/notes/LMJSU9OlpRo.md) |
+
+## 20. ウェブセキュリティ
+
+[再生リスト](https://www.youtube.com/playlist?list=PLWiFLcGkQgLzLBM4bvlLJTbFV70GMx6H7) / 3本 / 字幕精読 3本
+
+| 順 | 動画 | 字幕 | 本体 | 内容確認 |
+|---:|---|---|---|---|
+| 1 | [超入門：ウェブサイトのパスワード保護～ウェブサイトへのパスワード攻撃の現状～](https://www.youtube.com/watch?v=p_2tiP0qclQ) | 取得 | 未取得 | [字幕精読](../sources/notes/p_2tiP0qclQ.md) |
+| 2 | [超入門：ウェブサイトのパスワード保護～ウェブサイトのパスワード管理に対する誤解～](https://www.youtube.com/watch?v=D2ZK2z7hCj8) | 取得 | 未取得 | [字幕精読](../sources/notes/D2ZK2z7hCj8.md) |
+| 3 | [超入門：ウェブサイトのパスワード保護～ウェブサイトでパスワードを保護する方法～](https://www.youtube.com/watch?v=5jHALFTQ0ow) | 取得 | 未取得 | [字幕精読](../sources/notes/5jHALFTQ0ow.md) |
+
+## 21. ウェブセキュリティ
+
+[再生リスト](https://www.youtube.com/playlist?list=PLWiFLcGkQgLwa1RODTOnvu1HzTlhc7_LY) / 4本 / 字幕精読 4本
+
+| 順 | 動画 | 字幕 | 本体 | 内容確認 |
+|---:|---|---|---|---|
+| 1 | [脆弱性診断: CVE-2018-17082を用いてPHPのバージョンを特定する](https://www.youtube.com/watch?v=-JbTCJIuxxQ) | 取得 | 未取得 | [字幕精読](../sources/notes/-JbTCJIuxxQ.md) |
+| 2 | [CVE-2018-17082に学ぶHTTP Request Smuggling(HRS)入門](https://www.youtube.com/watch?v=VUBR1rVAquw) | 取得 | 未取得 | [字幕精読](../sources/notes/VUBR1rVAquw.md) |
+| 3 | [CVE-2018-17082に学ぶHTTPキャッシュ汚染攻撃](https://www.youtube.com/watch?v=jhyB5bcrdyo) | 取得 | 未取得 | [字幕精読](../sources/notes/jhyB5bcrdyo.md) |
+| 4 | [CVE-2018-17082に学ぶHTTPキャッシュ汚染攻撃](https://www.youtube.com/watch?v=jhyB5bcrdyo) | 取得 | 未取得 | [字幕精読](../sources/notes/jhyB5bcrdyo.md) |
+
+## 22. ウェブセキュリティ
+
+[再生リスト](https://www.youtube.com/playlist?list=PLWiFLcGkQgLyTqLuCZH-x8Udwtpo6VHkQ) / 3本 / 字幕精読 3本
+
+| 順 | 動画 | 字幕 | 本体 | 内容確認 |
+|---:|---|---|---|---|
+| 1 | [Nessusの無料版(Nessus Essentials)をインストールしてみよう](https://www.youtube.com/watch?v=SegCYc4_21U) | 取得 | 未取得 | [字幕精読](../sources/notes/SegCYc4_21U.md) |
+| 2 | [初めてのNessus: 徳丸本VMをNessusでプラットフォーム診断してみよう](https://www.youtube.com/watch?v=1TDP8Rlsdnc) | 取得 | 未取得 | [字幕精読](../sources/notes/1TDP8Rlsdnc.md) |
+| 3 | [Nessus Essentialsのクレデンシャルスキャンによりパッチ適用状況を確認してみよう](https://www.youtube.com/watch?v=VrP9B8tdW0g) | 取得 | 未取得 | [字幕精読](../sources/notes/VrP9B8tdW0g.md) |
+
+## 23. ウェブセキュリティ
+
+[再生リスト](https://www.youtube.com/playlist?list=PLWiFLcGkQgLzET56FepZ7tgT_QbpkdELU) / 9本 / 字幕精読 1本
+
+| 順 | 動画 | 字幕 | 本体 | 内容確認 |
+|---:|---|---|---|---|
+| 1 | [（取得不可: 非公開）](https://www.youtube.com/watch?v=fXVasf_Kyhs) | 未取得 | 未取得 | 未精読 |
+| 2 | [（取得不可: 非公開）](https://www.youtube.com/watch?v=y7wulJ2whQo) | 未取得 | 未取得 | 未精読 |
+| 3 | [（取得不可: 削除）](https://www.youtube.com/watch?v=XNgVeH12dEE) | 未取得 | 未取得 | 未精読 |
+| 4 | [（取得不可: 非公開）](https://www.youtube.com/watch?v=fYAT9e-RmWk) | 未取得 | 未取得 | 未精読 |
+| 5 | [（取得不可: 非公開）](https://www.youtube.com/watch?v=NSVGtxAQ5yQ) | 未取得 | 未取得 | 未精読 |
+| 6 | [（取得不可: 非公開）](https://www.youtube.com/watch?v=Vvgmeu128ak) | 未取得 | 未取得 | 未精読 |
+| 7 | [視聴者からの質問に答えるよ、カード情報をサイトに保持するサイトは非保持化に逆行?](https://www.youtube.com/watch?v=BcotMnV-ovc) | 取得 | 未取得 | [字幕精読](../sources/notes/BcotMnV-ovc.md) |
+| 8 | [（取得不可: 非公開）](https://www.youtube.com/watch?v=FpCabifwhKg) | 未取得 | 未取得 | 未精読 |
+| 9 | [（取得不可: 非公開）](https://www.youtube.com/watch?v=oh1gyuqdcH8) | 未取得 | 未取得 | 未精読 |
+
+## 24. ウェブセキュリティ
+
+[再生リスト](https://www.youtube.com/playlist?list=PLWiFLcGkQgLwW2Z2oxXWuKJrZsPm4yeTK) / 1本 / 字幕精読 1本
+
+| 順 | 動画 | 字幕 | 本体 | 内容確認 |
+|---:|---|---|---|---|
+| 1 | [もっとも悪用されたPHPの脆弱性CVE-2012-1823を検証する](https://www.youtube.com/watch?v=XiIPXQX8RRU) | 取得 | 未取得 | [字幕精読](../sources/notes/XiIPXQX8RRU.md) |
+
+## 25. ウェブセキュリティ
+
+[再生リスト](https://www.youtube.com/playlist?list=PLWiFLcGkQgLyeD3RSzCP5NZbI4Zpz0fSp) / 14本 / 字幕精読 12本
+
+| 順 | 動画 | 字幕 | 本体 | 内容確認 |
+|---:|---|---|---|---|
+| 1 | [脆弱なWordPressを脆弱性実習環境用に徳丸本VMにインストールする](https://www.youtube.com/watch?v=Vq0fpWhRThk) | 取得 | 未取得 | [字幕精読](../sources/notes/Vq0fpWhRThk.md) |
+| 2 | [WordPressの脆弱性をVisual Studio Codeで解析しよう](https://www.youtube.com/watch?v=Ys56eHNmXTg) | 取得 | 未取得 | [字幕精読](../sources/notes/Ys56eHNmXTg.md) |
+| 3 | [WordPressプラグインの脆弱性をVisual Studio Codeで解析しよう](https://www.youtube.com/watch?v=32iZDXbYl6k) | 取得 | 未取得 | [字幕精読](../sources/notes/32iZDXbYl6k.md) |
+| 4 | [（取得不可: 非公開）](https://www.youtube.com/watch?v=fpdQAEjgxOc) | 未取得 | 未取得 | 未精読 |
+| 5 | [（取得不可: 非公開）](https://www.youtube.com/watch?v=aGS26pW2gY4) | 未取得 | 未取得 | 未精読 |
+| 6 | [Nessusの無料版(Nessus Essentials)をインストールしてみよう](https://www.youtube.com/watch?v=SegCYc4_21U) | 取得 | 未取得 | [字幕精読](../sources/notes/SegCYc4_21U.md) |
+| 7 | [初めてのNessus: 徳丸本VMをNessusでプラットフォーム診断してみよう](https://www.youtube.com/watch?v=1TDP8Rlsdnc) | 取得 | 未取得 | [字幕精読](../sources/notes/1TDP8Rlsdnc.md) |
+| 8 | [会員登録が混雑するとIDが重複してしまうサイトを作ってみた](https://www.youtube.com/watch?v=VfGrpX3V6j8) | 取得 | 未取得 | [字幕精読](../sources/notes/VfGrpX3V6j8.md) |
+| 9 | [大抵の解説記事に存在するファイル名重複チェック時のTOCTOU競合脆弱性](https://www.youtube.com/watch?v=wAMs2x_Ysa4) | 取得 | 未取得 | [字幕精読](../sources/notes/wAMs2x_Ysa4.md) |
+| 10 | [脆弱性診断: CVE-2018-17082を用いてPHPのバージョンを特定する](https://www.youtube.com/watch?v=-JbTCJIuxxQ) | 取得 | 未取得 | [字幕精読](../sources/notes/-JbTCJIuxxQ.md) |
+| 11 | [徳丸本VMに1行追加するだけでメールアドレス改ざんの実習環境を作ろう](https://www.youtube.com/watch?v=1MpNWGLTP1g) | 取得 | 未取得 | [字幕精読](../sources/notes/1MpNWGLTP1g.md) |
+| 12 | [CVE-2018-17082に学ぶHTTPキャッシュ汚染攻撃](https://www.youtube.com/watch?v=jhyB5bcrdyo) | 取得 | 未取得 | [字幕精読](../sources/notes/jhyB5bcrdyo.md) |
+| 13 | [クロスサイトスクリプティング(XSS)対策としてCookieのHttpOnly属性でどこまで安全になるのか](https://www.youtube.com/watch?v=4JREwhSC2dQ) | 取得 | 未取得 | [字幕精読](../sources/notes/4JREwhSC2dQ.md) |
+| 14 | [徳丸本実習環境Docker版をWindows10/11に30分で導入する](https://www.youtube.com/watch?v=07k-7Q2xGzY) | 取得 | 未取得 | [字幕精読](../sources/notes/07k-7Q2xGzY.md) |
+
+## 26. ウェブセキュリティ
+
+[再生リスト](https://www.youtube.com/playlist?list=PLWiFLcGkQgLzwCT3H5B9HprjkxXMjsbBn) / 2本 / 字幕精読 2本
+
+| 順 | 動画 | 字幕 | 本体 | 内容確認 |
+|---:|---|---|---|---|
+| 1 | [安全でないデシリアライゼーション入門～基礎編～](https://www.youtube.com/watch?v=fwk-aThG6ik) | 取得 | 未取得 | [字幕精読](../sources/notes/fwk-aThG6ik.md) |
+| 2 | [安全でないデシリアライゼーション入門～応用編～](https://www.youtube.com/watch?v=KwaMa5b9_5E) | 取得 | 未取得 | [字幕精読](../sources/notes/KwaMa5b9_5E.md) |
 

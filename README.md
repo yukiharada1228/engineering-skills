@@ -1,10 +1,10 @@
 # Engineering Skills
 
-日本語の技術・プレゼン動画26本に基づく23個のAgent Skills、AIcia Solid Projectの数学・機械学習11再生リストに基づく95個、記事・スライド・聴講メモなど動画以外の資料に基づく5個を加えた全123個です。独自に再構成した資料であり、登壇者・著者による公式・監修済みのSkillsではありません。
+日本語の技術・プレゼン動画26本に基づく23個のAgent Skills、AIcia Solid Projectの数学・機械学習11再生リストに基づく95個、記事・スライド・聴講メモなど動画以外の資料に基づく5個、徳丸浩のウェブセキュリティ講座15再生リストに基づく19個を加えた全142個です。独自に再構成した資料であり、登壇者・著者による公式・監修済みのSkillsではありません。
 
-**現在は全123個ともDRAFTです。** 前回の12本は字幕を読み、代表映像を確認しました。2026-11-25にユーザーから字幕中心の確認でよいとの了承があり、音声付き全編視聴を必須の完了条件から外しました。実施していない視聴を実施済みとは記録しません。
+**現在は全142個ともDRAFTです。** 前回の12本は字幕を読み、代表映像を確認しました。2026-11-25にユーザーから字幕中心の確認でよいとの了承があり、音声付き全編視聴を必須の完了条件から外しました。実施していない視聴を実施済みとは記録しません。
 
-AIcia追加分は11リスト・延べ196本、重複を除いて161本・約67時間です。**全161本の字幕全文を精読し、95個のSkillへ整理しました。今回依頼された範囲のSkill化は完了しています。** 動画由来の23個と合わせて118個で、動画以外の資料に基づく5個（デザインシステム、フロントエンドのルールとテスト、TAKT、ゼロデイ対応）が加わり全123個です。動画本体と日本語字幕も全161本取得済みです。
+AIcia追加分は11リスト・延べ196本、重複を除いて161本・約67時間です。**全161本の字幕全文を精読し、95個のSkillへ整理しました。今回依頼された範囲のSkill化は完了しています。** 動画由来の23個と合わせて118個で、動画以外の資料に基づく5個（デザインシステム、フロントエンドのルールとテスト、TAKT、ゼロデイ対応）と、徳丸浩のウェブセキュリティ講座の19個が加わり全142個です。動画本体と日本語字幕も全161本取得済みです。
 
 [動画ごとのSkill対応と監査結果](docs/AICIA_COVERAGE.md)、[再生リスト一覧](docs/AICIA_PLAYLISTS.md)、[確認記録](docs/REVIEW_STATUS.md)から出典と確認範囲を辿れます。全件DRAFTを維持し、音声付き全編視聴・全図表の照合・各モデルの学習性能の再現を完了したとはしていません。
 
@@ -21,7 +21,7 @@ npx skills add yukiharada1228/engineering-skills --list
 # 必要なSkillをCodexのユーザー領域へ導入
 npx skills add yukiharada1228/engineering-skills --skill presentation-story-rehearsal -a codex -g
 
-# 全123個をCodexへ導入（全件DRAFT）
+# 全142個をCodexへ導入（全件DRAFT）
 npx skills add yukiharada1228/engineering-skills --skill '*' -a codex -g
 ```
 
@@ -156,6 +156,25 @@ npx skills add yukiharada1228/engineering-skills --skill '*' -a codex -g
 | [frontend-test-layering](skills/frontend-test-layering/SKILL.md) | テストの種類と実行時機、getByRole、観点の雛形、MSWの環境分け | 聴講メモ・弁護士ドットコム カバレッジ100% |
 | [takt-agent-workflow-design](skills/takt-agent-workflow-design/SKILL.md) | AIエージェントの手順・レビューの戻り・承認点をTAKTで定義 | nrslib/takt文書・聴講メモ |
 | [zero-day-preventive-stop](skills/zero-day-preventive-stop/SKILL.md) | 修正版公開前の予防停止、入手経路の棚卸し、案内と再開 | コドモン PHP2Shell振り返り |
+| [manual-web-vulnerability-assessment](skills/manual-web-vulnerability-assessment/SKILL.md) | 許可範囲での手動診断、画面一覧表、判定基準と再検証 | 徳丸浩 Bad Todo 5本ほか |
+| [open-redirect-review](skills/open-redirect-review/SKILL.md) | リダイレクトの入出力点、遷移先の固定と許可リスト | 徳丸浩 Bad Todo |
+| [check-then-act-race-fix](skills/check-then-act-race-fix/SKILL.md) | 確認してから更新する処理の競合、一意制約と原子的操作 | 徳丸浩 徳丸本VM 2本 |
+| [account-update-authorization-check](skills/account-update-authorization-check/SKILL.md) | メールアドレス等の変更の認可・再認証・通知 | 徳丸浩 徳丸本VM |
+| [platform-scan-triage](skills/platform-scan-triage/SKILL.md) | プラットフォーム診断の範囲、認証付きスキャン、誤検知判定 | 徳丸浩 Nessus 3本 |
+| [session-cookie-transport-check](skills/session-cookie-transport-check/SKILL.md) | Cookie属性、HTTPS・HSTS、改ざん前提の点検 | 徳丸浩 Cookie・中間者攻撃 4本 |
+| [dns-rebinding-defense](skills/dns-rebinding-defense/SKILL.md) | Host許可リストと認証による内部サービスの防御 | 徳丸浩 DNSリバインディング 3本 |
+| [published-vulnerability-impact-check](skills/published-vulnerability-impact-check/SKILL.md) | CVEの影響判定、実行方式・構成・バックポート | 徳丸浩 PHP CVE 2本 |
+| [http-smuggling-cache-poisoning-review](skills/http-smuggling-cache-poisoning-review/SKILL.md) | プロキシとバックエンドの解釈の一致、キャッシュキー | 徳丸浩 CVE-2018-17082 2本 |
+| [known-vulnerability-root-cause-debugging](skills/known-vulnerability-root-cause-debugging/SKILL.md) | 隔離環境とデバッガでの既知脆弱性の原因調査 | 徳丸浩 WordPress 3本 |
+| [untrusted-deserialization-review](skills/untrusted-deserialization-review/SKILL.md) | 信頼できない入力のデシリアライズの洗い出しと置換 | 徳丸浩 デシリアライゼーション 2本 |
+| [web-password-protection](skills/web-password-protection/SKILL.md) | パスワード保存方式、試行制限、多要素認証 | 徳丸浩 パスワード保護 3本 |
+| [ec-card-data-protection](skills/ec-card-data-protection/SKILL.md) | カード情報の非保持化、決済方式、改ざん対策 | 徳丸浩 カード情報 2本 |
+| [xss-defense-review](skills/xss-defense-review/SKILL.md) | 出力文脈ごとのエスケープ、補助策の位置づけ | 徳丸浩 XSS記事ライブ |
+| [csrf-defense-selection](skills/csrf-defense-selection/SKILL.md) | トークン、Fetch Metadata、SameSiteの選択 | 徳丸浩 CSRFチートシートほか |
+| [security-header-evaluation](skills/security-header-evaluation/SKILL.md) | セキュリティヘッダの効果・副作用・重大度 | 徳丸浩 ヘッダライブ |
+| [ambient-identity-auth-review](skills/ambient-identity-auth-review/SKILL.md) | IP・中継ヘッダ・端末IDを本人確認に使う設計 | 徳丸浩 iモードライブ |
+| [phishing-aware-auth-design](skills/phishing-aware-auth-design/SKILL.md) | フィッシング耐性、登録・復旧経路、利用者負担 | 徳丸浩 人にやさしいセキュリティ |
+| [inherited-web-code-pitfall-review](skills/inherited-web-code-pitfall-review/SKILL.md) | 記事・Q&A・古いPHPから流用するコードの点検 | 徳丸浩 Q&A・PHP史ライブ |
 
 $factor-analysis-vs-pca は潜在構造の解釈と圧縮を選び分ける場面、$bayes-conditioning は逆確率の計算に使えます。
 
@@ -182,6 +201,8 @@ docs/                           確認状態と拡張手順
 ## 元資料と権利
 
 動画・字幕・スライドは各権利者の資料です。GitHubには元動画、全文字幕、抽出画像を含めません。ローカルの `local/raw/<video-id>/` に保存します。配布するのは自作の手順・要点・出典リンクです。各Skillのreferenceにも出典を同梱し、切り出して導入しても追跡できるようにしています。
+
+2026-12-15に、徳丸浩のウェブセキュリティ講座の15再生リスト（延べ79本・重複除外63本）を登録しました。取得できた48本（約17.8時間）の字幕全文を精読し、19個のSkillを追加、cors-diagnosisとlocal-app-security-testingに追記しました。残り15本は取得時に非公開・削除済み・配信予定で、確認していません。動画本体は取得しておらず、映像の照合は未実施です。古い動画の仕様・製品条件は現行の一次資料で補正しています。防御と、自分の管理下または許可された範囲での診断のためのSkillで、攻撃手順や攻撃コードは含めていません。
 
 ソースごとの原資料は [sources/videos.json](sources/videos.json)、[sources/documents.json](sources/documents.json) と [sources/notes](sources/notes) から参照できます。
 
