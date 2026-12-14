@@ -5116,5 +5116,1679 @@
       "reviewed_on": "2026-12-03",
       "caption_transcript_sha256": "6d57682f67640913ae081e71ea8b9ae8c37b91493f0538bb7f7b15d345272e01"
     }
+  },
+  {
+    "id": "aXNhsQbeJec",
+    "url": "https://www.youtube.com/watch?v=aXNhsQbeJec",
+    "title": "Bad Todoで、いちばん簡単なSQLインジェクションを試してみた",
+    "duration": 1117,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLWiFLcGkQgLzxPw23mQniahM_kPH_EsVH"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        1110
+      ],
+      "reviewed_on": "2026-12-15",
+      "caption_transcript_sha256": "079ce5ee30659f2daa89b17b09ea557967d8437f2d21a100df79d8faa715cd60"
+    },
+    "channel": "徳丸浩のウェブセキュリティ講座",
+    "upload_date": "20230313"
+  },
+  {
+    "id": "ZpJZdJP6ngk",
+    "url": "https://www.youtube.com/watch?v=ZpJZdJP6ngk",
+    "title": "脆弱性てんこ盛り～やられアプリBad TodoをWindows10にインストールする",
+    "duration": 907,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLWiFLcGkQgLzxPw23mQniahM_kPH_EsVH"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        902
+      ],
+      "reviewed_on": "2026-12-15",
+      "caption_transcript_sha256": "96a72ce18c327859845671e34ebdc33128c9a836d821985e07f21d2940f29020"
+    },
+    "channel": "徳丸浩のウェブセキュリティ講座",
+    "upload_date": "20230228"
+  },
+  {
+    "id": "bVzZVw5U29Y",
+    "url": "https://www.youtube.com/watch?v=bVzZVw5U29Y",
+    "title": "脆弱性てんこ盛り やられアプリ Bad Todo 公開の儀",
+    "duration": 3681,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLWiFLcGkQgLzxPw23mQniahM_kPH_EsVH",
+      "PLWiFLcGkQgLzax6ThnKxHqoZXW5IW9QMn"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        26,
+        3671
+      ],
+      "reviewed_on": "2026-12-15",
+      "caption_transcript_sha256": "88b715974134130f233a1c268b81201b005fcfd84e3da64061638b6ed72cdcc7"
+    },
+    "channel": "徳丸浩のウェブセキュリティ講座",
+    "upload_date": "20230228"
+  },
+  {
+    "id": "8MopUnF7pUw",
+    "url": "https://www.youtube.com/watch?v=8MopUnF7pUw",
+    "title": "Bad Todoツアー～Bad Todoの機能を一通り試す～",
+    "duration": 1570,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLWiFLcGkQgLzxPw23mQniahM_kPH_EsVH"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        1567
+      ],
+      "reviewed_on": "2026-12-15",
+      "caption_transcript_sha256": "ed0a83b02fa8d815d21859c03987e4db5e3d82020eea0b698ac434e0bb8da2e0"
+    },
+    "channel": "徳丸浩のウェブセキュリティ講座",
+    "upload_date": "20230314"
+  },
+  {
+    "id": "gtt8UtFukYc",
+    "url": "https://www.youtube.com/watch?v=gtt8UtFukYc",
+    "title": "Bad Todoでオープンリダイレクトを脆弱性診断してみよう（ネタバレ注意）",
+    "duration": 1222,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLWiFLcGkQgLzxPw23mQniahM_kPH_EsVH"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        1215
+      ],
+      "reviewed_on": "2026-12-15",
+      "caption_transcript_sha256": "71cb0c3b52b739ad98086a569a9b8abf699897d24df9254e75c8911c7ceff540"
+    },
+    "channel": "徳丸浩のウェブセキュリティ講座",
+    "upload_date": "20230811"
+  },
+  {
+    "id": "s4EZgsfftL8",
+    "url": "https://www.youtube.com/watch?v=s4EZgsfftL8",
+    "title": "DNSリバインディング(DNS Rebinding)入門",
+    "duration": 807,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLWiFLcGkQgLwBixm0dRosyiJbe3FCoD9t"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        800
+      ],
+      "reviewed_on": "2026-12-15",
+      "caption_transcript_sha256": "5f1006c07353b011f515dadf514478eccb7284663ea13d1069fedff491ca9073"
+    },
+    "channel": "徳丸浩のウェブセキュリティ講座",
+    "upload_date": "20220509"
+  },
+  {
+    "id": "o3IbELB08_E",
+    "url": "https://www.youtube.com/watch?v=o3IbELB08_E",
+    "title": "DNSリバインディングにどう立ち向かうべきか（脅威編）",
+    "duration": 950,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLWiFLcGkQgLwBixm0dRosyiJbe3FCoD9t"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        943
+      ],
+      "reviewed_on": "2026-12-15",
+      "caption_transcript_sha256": "7c0cb8d97ba480d1dcaffaf8eeb958276c69583fb9598ef5f6e811265712f20a"
+    },
+    "channel": "徳丸浩のウェブセキュリティ講座",
+    "upload_date": "20220928"
+  },
+  {
+    "id": "gjWo2OYBYf8",
+    "url": "https://www.youtube.com/watch?v=gjWo2OYBYf8",
+    "title": "DNSリバインディングにどう立ち向かうべきか（対策編）",
+    "duration": 871,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLWiFLcGkQgLwBixm0dRosyiJbe3FCoD9t"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        865
+      ],
+      "reviewed_on": "2026-12-15",
+      "caption_transcript_sha256": "6eeeea17712828602b1a7aa6d3e6527e5f6fffec1473a0678dd0f08a1ce29d72"
+    },
+    "channel": "徳丸浩のウェブセキュリティ講座",
+    "upload_date": "20220928"
+  },
+  {
+    "id": "Vq0fpWhRThk",
+    "url": "https://www.youtube.com/watch?v=Vq0fpWhRThk",
+    "title": "脆弱なWordPressを脆弱性実習環境用に徳丸本VMにインストールする",
+    "duration": 412,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLWiFLcGkQgLw7Uu1IrMqXO84PduryFB76",
+      "PLWiFLcGkQgLyeD3RSzCP5NZbI4Zpz0fSp"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        1,
+        408
+      ],
+      "reviewed_on": "2026-12-15",
+      "caption_transcript_sha256": "b033e985eedbae29aa82315d0b47e07d979123f7e38b19ad9aaf2be3a0fa2a36"
+    },
+    "channel": "徳丸浩のウェブセキュリティ講座",
+    "upload_date": "20200422"
+  },
+  {
+    "id": "32iZDXbYl6k",
+    "url": "https://www.youtube.com/watch?v=32iZDXbYl6k",
+    "title": "WordPressプラグインの脆弱性をVisual Studio Codeで解析しよう",
+    "duration": 711,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLWiFLcGkQgLw7Uu1IrMqXO84PduryFB76",
+      "PLWiFLcGkQgLyeD3RSzCP5NZbI4Zpz0fSp"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        708
+      ],
+      "reviewed_on": "2026-12-15",
+      "caption_transcript_sha256": "083f1f3444d84cf5ded23042f5b34af161aec2ea130aa06bfb51184fdcfa611e"
+    },
+    "channel": "徳丸浩のウェブセキュリティ講座",
+    "upload_date": "20200428"
+  },
+  {
+    "id": "Ys56eHNmXTg",
+    "url": "https://www.youtube.com/watch?v=Ys56eHNmXTg",
+    "title": "WordPressの脆弱性をVisual Studio Codeで解析しよう",
+    "duration": 621,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLWiFLcGkQgLw7Uu1IrMqXO84PduryFB76",
+      "PLWiFLcGkQgLyeD3RSzCP5NZbI4Zpz0fSp"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        1,
+        615
+      ],
+      "reviewed_on": "2026-12-15",
+      "caption_transcript_sha256": "130dcafff3c29be1d62483d292acd6aae02b273917556a3fc1e0c6d84ca75baa"
+    },
+    "channel": "徳丸浩のウェブセキュリティ講座",
+    "upload_date": "20200427"
+  },
+  {
+    "id": "k0xBCjWPqcU",
+    "url": "https://www.youtube.com/watch?v=k0xBCjWPqcU",
+    "title": "偽Wi-Fiアクセスポイントで本当にパスワードは盗聴できるか試してみた",
+    "duration": 1029,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLWiFLcGkQgLxlVpAwWzZyiEQZAEtjYxaE"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        1026
+      ],
+      "reviewed_on": "2026-12-15",
+      "caption_transcript_sha256": "b93ca43daac9c3d3588bffda0c5916e2cde4a1fca08d01f2532bd56586610322"
+    },
+    "channel": "徳丸浩のウェブセキュリティ講座",
+    "upload_date": "20220406"
+  },
+  {
+    "id": "GP1eEit1quY",
+    "url": "https://www.youtube.com/watch?v=GP1eEit1quY",
+    "title": "常時SSLでもCookieの改ざんはできるワケ",
+    "duration": 915,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLWiFLcGkQgLxlVpAwWzZyiEQZAEtjYxaE",
+      "PLWiFLcGkQgLx8lbno3zZEinqu5C19hwET"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        905
+      ],
+      "reviewed_on": "2026-12-15",
+      "caption_transcript_sha256": "faef7e674dceaa19f23d00a2b45a1c75ed4905f8b6658ad5fa604aad5d6f4367"
+    },
+    "channel": "徳丸浩のウェブセキュリティ講座",
+    "upload_date": "20200816"
+  },
+  {
+    "id": "yXNOJE9kGK8",
+    "url": "https://www.youtube.com/watch?v=yXNOJE9kGK8",
+    "title": "TCP/IPを理解している人ほど間違いやすい 常時SSLでもCookieのSecure属性が必要な理由",
+    "duration": 611,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLWiFLcGkQgLxlVpAwWzZyiEQZAEtjYxaE",
+      "PLWiFLcGkQgLx8lbno3zZEinqu5C19hwET"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        602
+      ],
+      "reviewed_on": "2026-12-15",
+      "caption_transcript_sha256": "4194a2ab4778cfbfe56d4fa075d34ae3c16f37f77d80028707b89a8a542f3972"
+    },
+    "channel": "徳丸浩のウェブセキュリティ講座",
+    "upload_date": "20200811"
+  },
+  {
+    "id": "fpdQAEjgxOc",
+    "url": "https://www.youtube.com/watch?v=fpdQAEjgxOc",
+    "title": "（取得不可: 非公開）",
+    "duration": 0,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "unavailable",
+    "playlist_ids": [
+      "PLWiFLcGkQgLxlVpAwWzZyiEQZAEtjYxaE",
+      "PLWiFLcGkQgLyeD3RSzCP5NZbI4Zpz0fSp"
+    ],
+    "review": {
+      "caption_analysis": "unavailable",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": false,
+      "media_downloaded": false,
+      "metadata_downloaded": false,
+      "last_acquisition_returncode": 1,
+      "unavailable_reason": "2026-12-15の取得時に非公開のため取得不可"
+    }
+  },
+  {
+    "id": "747evh4mlRI",
+    "url": "https://www.youtube.com/watch?v=747evh4mlRI",
+    "title": "セキュリティの制約でiモードが発展できなかった理由（わけ）",
+    "duration": 3675,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLWiFLcGkQgLzax6ThnKxHqoZXW5IW9QMn"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        4,
+        3626
+      ],
+      "reviewed_on": "2026-12-15",
+      "caption_transcript_sha256": "8464f312e3a270f566b46e06eab3f7452e5cafa9819afb469e9e2afa03460b32"
+    },
+    "channel": "徳丸浩のウェブセキュリティ講座",
+    "upload_date": "20211216"
+  },
+  {
+    "id": "ylfDiAyzJXs",
+    "url": "https://www.youtube.com/watch?v=ylfDiAyzJXs",
+    "title": "（取得不可: 非公開）",
+    "duration": 0,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "unavailable",
+    "playlist_ids": [
+      "PLWiFLcGkQgLzax6ThnKxHqoZXW5IW9QMn"
+    ],
+    "review": {
+      "caption_analysis": "unavailable",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": false,
+      "media_downloaded": false,
+      "metadata_downloaded": false,
+      "last_acquisition_returncode": 1,
+      "unavailable_reason": "2026-12-15の取得時に非公開のため取得不可"
+    }
+  },
+  {
+    "id": "IL5Im3mzz1o",
+    "url": "https://www.youtube.com/watch?v=IL5Im3mzz1o",
+    "title": "OWASP CSRF防御チートシートにツッコミをいれる",
+    "duration": 2750,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLWiFLcGkQgLzax6ThnKxHqoZXW5IW9QMn",
+      "PLWiFLcGkQgLx8lbno3zZEinqu5C19hwET"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        5,
+        2716
+      ],
+      "reviewed_on": "2026-12-15",
+      "caption_transcript_sha256": "d173373c0b63796fcdb6d038202050f36179192e7754778ac8ce9bbadd9991d4"
+    },
+    "channel": "徳丸浩のウェブセキュリティ講座",
+    "upload_date": "20211104"
+  },
+  {
+    "id": "xqcEiXd90aM",
+    "url": "https://www.youtube.com/watch?v=xqcEiXd90aM",
+    "title": "Teratailの質問を見ながらだらだら配信するよ",
+    "duration": 0,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "unavailable",
+    "playlist_ids": [
+      "PLWiFLcGkQgLzax6ThnKxHqoZXW5IW9QMn"
+    ],
+    "review": {
+      "caption_analysis": "unavailable",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": false,
+      "media_downloaded": false,
+      "metadata_downloaded": false,
+      "last_acquisition_returncode": 1,
+      "unavailable_reason": "2026-12-15の取得時に配信予定のため取得不可"
+    }
+  },
+  {
+    "id": "9s3k4TK72sY",
+    "url": "https://www.youtube.com/watch?v=9s3k4TK72sY",
+    "title": "10月20日18:00～ライブ",
+    "duration": 2785,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLWiFLcGkQgLzax6ThnKxHqoZXW5IW9QMn"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        11,
+        2709
+      ],
+      "reviewed_on": "2026-12-15",
+      "caption_transcript_sha256": "8225aa7f879b7fdf4088265d4f77a4d55293c4d9dc61548c6022042bdb68975f"
+    },
+    "channel": "徳丸浩のウェブセキュリティ講座",
+    "upload_date": "20211020"
+  },
+  {
+    "id": "JuEzVi3Xp6s",
+    "url": "https://www.youtube.com/watch?v=JuEzVi3Xp6s",
+    "title": "『誰一人取り残さない、人にやさしいデジタル化』実現のカギ～『人にやさしいセキュリティ』を考える～",
+    "duration": 3950,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLWiFLcGkQgLzax6ThnKxHqoZXW5IW9QMn"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        7,
+        3926
+      ],
+      "reviewed_on": "2026-12-15",
+      "caption_transcript_sha256": "fd9da4a05d29e08c16b5f7685a4784705162467bc6cf5f520dff7d19f88e15cd"
+    },
+    "channel": "徳丸浩のウェブセキュリティ講座",
+    "upload_date": "20211011"
+  },
+  {
+    "id": "XgUie6yvOuE",
+    "url": "https://www.youtube.com/watch?v=XgUie6yvOuE",
+    "title": "レンタルサーバーにクレジットカード情報を保存できるかについての独り言",
+    "duration": 1788,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLWiFLcGkQgLzax6ThnKxHqoZXW5IW9QMn"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        5,
+        1703
+      ],
+      "reviewed_on": "2026-12-15",
+      "caption_transcript_sha256": "2920f24dbd7666878f477cf250309e5449a9be120ca76adc3a1db002e3f1ee2e"
+    },
+    "channel": "徳丸浩のウェブセキュリティ講座",
+    "upload_date": "20210329"
+  },
+  {
+    "id": "aa9RILidGes",
+    "url": "https://www.youtube.com/watch?v=aa9RILidGes",
+    "title": "業界未経験者のセキュリティエンジニア就職に関する独り言（主に脆弱性診断員、Q&Aタイムあり）",
+    "duration": 3130,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLWiFLcGkQgLzax6ThnKxHqoZXW5IW9QMn"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        2,
+        3018
+      ],
+      "reviewed_on": "2026-12-15",
+      "caption_transcript_sha256": "3724428b58eaf07ea6b056785d9b6503e42c414b698cbc2755db25710fabf8d8"
+    },
+    "channel": "徳丸浩のウェブセキュリティ講座",
+    "upload_date": "20210313"
+  },
+  {
+    "id": "LvmttQW4LLI",
+    "url": "https://www.youtube.com/watch?v=LvmttQW4LLI",
+    "title": "（取得不可: 非公開）",
+    "duration": 0,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "unavailable",
+    "playlist_ids": [
+      "PLWiFLcGkQgLzax6ThnKxHqoZXW5IW9QMn"
+    ],
+    "review": {
+      "caption_analysis": "unavailable",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": false,
+      "media_downloaded": false,
+      "metadata_downloaded": false,
+      "last_acquisition_returncode": 1,
+      "unavailable_reason": "2026-12-15の取得時に非公開のため取得不可"
+    }
+  },
+  {
+    "id": "rEAEUJ1oDjA",
+    "url": "https://www.youtube.com/watch?v=rEAEUJ1oDjA",
+    "title": "『クロスサイトスクリプティング対策』でGoogle検索した上位記事にツッコミを入れる",
+    "duration": 3438,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLWiFLcGkQgLzax6ThnKxHqoZXW5IW9QMn"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        3304
+      ],
+      "reviewed_on": "2026-12-15",
+      "caption_transcript_sha256": "f83d79545b45ccf90b6d1f116f502e96c2dfdf48b05676789534f84214a8c1c2"
+    },
+    "channel": "徳丸浩のウェブセキュリティ講座",
+    "upload_date": "20210302"
+  },
+  {
+    "id": "60hcLvkRmBI",
+    "url": "https://www.youtube.com/watch?v=60hcLvkRmBI",
+    "title": "（取得不可: 非公開）",
+    "duration": 0,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "unavailable",
+    "playlist_ids": [
+      "PLWiFLcGkQgLzax6ThnKxHqoZXW5IW9QMn"
+    ],
+    "review": {
+      "caption_analysis": "unavailable",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": false,
+      "media_downloaded": false,
+      "metadata_downloaded": false,
+      "last_acquisition_returncode": 1,
+      "unavailable_reason": "2026-12-15の取得時に非公開のため取得不可"
+    }
+  },
+  {
+    "id": "8Ta-IQjGB64",
+    "url": "https://www.youtube.com/watch?v=8Ta-IQjGB64",
+    "title": "お昼休みにQiitaの記事を見ながらだらだらライブ配信するよ",
+    "duration": 1518,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLWiFLcGkQgLzax6ThnKxHqoZXW5IW9QMn"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        3,
+        1517
+      ],
+      "reviewed_on": "2026-12-15",
+      "caption_transcript_sha256": "6dd75f7a8717963322c368b70345d1543486b3f238484a1070aa5740ef227825"
+    },
+    "channel": "徳丸浩のウェブセキュリティ講座",
+    "upload_date": "20210202"
+  },
+  {
+    "id": "vFVc_lzf-rA",
+    "url": "https://www.youtube.com/watch?v=vFVc_lzf-rA",
+    "title": "Teratailの質問を見ながらだらだら配信するよ",
+    "duration": 988,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLWiFLcGkQgLzax6ThnKxHqoZXW5IW9QMn"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        960
+      ],
+      "reviewed_on": "2026-12-15",
+      "caption_transcript_sha256": "1629b4ea11823df26f9cc67c0a4724dc705c87f653cfa43ca43bf1628b8c40dc"
+    },
+    "channel": "徳丸浩のウェブセキュリティ講座",
+    "upload_date": "20210130"
+  },
+  {
+    "id": "CV4ooXEG2P8",
+    "url": "https://www.youtube.com/watch?v=CV4ooXEG2P8",
+    "title": "2007年「例えば、PHPを避ける」と言われてしまった当時を懐かしむ",
+    "duration": 4859,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLWiFLcGkQgLzax6ThnKxHqoZXW5IW9QMn"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        3,
+        4792
+      ],
+      "reviewed_on": "2026-12-15",
+      "caption_transcript_sha256": "6fcce0b8534e327aecd275049e2d8d92c54ce1adc4c6efd9f05888de4e926d80"
+    },
+    "channel": "徳丸浩のウェブセキュリティ講座",
+    "upload_date": "20211222"
+  },
+  {
+    "id": "NRaU_dRvncQ",
+    "url": "https://www.youtube.com/watch?v=NRaU_dRvncQ",
+    "title": "セキュリティのHTTPレスポンスヘッダでどれくらい安全になる?",
+    "duration": 3757,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLWiFLcGkQgLzax6ThnKxHqoZXW5IW9QMn"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        8,
+        3756
+      ],
+      "reviewed_on": "2026-12-15",
+      "caption_transcript_sha256": "44d854f63dfe3b286bc3573c8b01cea75301f7fef96ea21278f32976c5acd905"
+    },
+    "channel": "徳丸浩のウェブセキュリティ講座",
+    "upload_date": "20240408"
+  },
+  {
+    "id": "wVV92iKB2zs",
+    "url": "https://www.youtube.com/watch?v=wVV92iKB2zs",
+    "title": "「ウェブ・セキュリティ実務知識試験」ベーター試験開始にあたり吉政忠志x徳丸浩バーチャル対談を実施いたしました。",
+    "duration": 386,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLWiFLcGkQgLxWcxiLnwfXNsOJw1ENi0vm"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        7,
+        376
+      ],
+      "reviewed_on": "2026-12-15",
+      "caption_transcript_sha256": "f4accefc6e60f477a0ead1dae34e9bb7def75e62efcbdbada7d728c475d46e28"
+    },
+    "channel": "徳丸浩のウェブセキュリティ講座",
+    "upload_date": "20201211"
+  },
+  {
+    "id": "LMJSU9OlpRo",
+    "url": "https://www.youtube.com/watch?v=LMJSU9OlpRo",
+    "title": "ウェブセキュリティ基礎試験予行問題集",
+    "duration": 535,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLWiFLcGkQgLxWcxiLnwfXNsOJw1ENi0vm",
+      "PLWiFLcGkQgLwlMMAmRwSZGnh2gl-kG4T7"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        526
+      ],
+      "reviewed_on": "2026-12-15",
+      "caption_transcript_sha256": "bb4953d9cf993e8db15c7b1b36db039eb242a9cbe5a57243cdcc7c170debe410"
+    },
+    "channel": "徳丸浩のウェブセキュリティ講座",
+    "upload_date": "20200716"
+  },
+  {
+    "id": "Fp-TpV7suuU",
+    "url": "https://www.youtube.com/watch?v=Fp-TpV7suuU",
+    "title": "ウェブセキュリティ基礎試験開始にあたり吉政忠志x徳丸浩バーチャル対談",
+    "duration": 400,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLWiFLcGkQgLxWcxiLnwfXNsOJw1ENi0vm",
+      "PLWiFLcGkQgLwlMMAmRwSZGnh2gl-kG4T7"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        9,
+        391
+      ],
+      "reviewed_on": "2026-12-15",
+      "caption_transcript_sha256": "8b3711b599f7bf43f9c488c77df25a6a57d1e38d1261ef046110d32683f21545"
+    },
+    "channel": "徳丸浩のウェブセキュリティ講座",
+    "upload_date": "20200715"
+  },
+  {
+    "id": "4JREwhSC2dQ",
+    "url": "https://www.youtube.com/watch?v=4JREwhSC2dQ",
+    "title": "クロスサイトスクリプティング(XSS)対策としてCookieのHttpOnly属性でどこまで安全になるのか",
+    "duration": 819,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLWiFLcGkQgLx8lbno3zZEinqu5C19hwET",
+      "PLWiFLcGkQgLyeD3RSzCP5NZbI4Zpz0fSp"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        812
+      ],
+      "reviewed_on": "2026-12-15",
+      "caption_transcript_sha256": "8c84a481ca1d55bd73e4974ca8fba21a7370df519fc0bcc207b972a9a74a450e"
+    },
+    "channel": "徳丸浩のウェブセキュリティ講座",
+    "upload_date": "20200725"
+  },
+  {
+    "id": "yBcnonX8Eak",
+    "url": "https://www.youtube.com/watch?v=yBcnonX8Eak",
+    "title": "今日こそ理解するCORS",
+    "duration": 1075,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLWiFLcGkQgLx8lbno3zZEinqu5C19hwET"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        1068
+      ],
+      "reviewed_on": "2026-12-15",
+      "caption_transcript_sha256": "d84d05dd354f0449b3f3962bfced7d07e7be13146314d90b4afe4afe7c90f736"
+    },
+    "channel": "徳丸浩のウェブセキュリティ講座",
+    "upload_date": "20211118"
+  },
+  {
+    "id": "ryztmcFf01Y",
+    "url": "https://www.youtube.com/watch?v=ryztmcFf01Y",
+    "title": "CORSの原理を知って正しく使おう",
+    "duration": 896,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLWiFLcGkQgLx8lbno3zZEinqu5C19hwET"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        885
+      ],
+      "reviewed_on": "2026-12-15",
+      "caption_transcript_sha256": "ac2ed0749d7e8a35b8d4288c25af090848fcf443d54621c4edd7d40d7f969475"
+    },
+    "channel": "徳丸浩のウェブセキュリティ講座",
+    "upload_date": "20200928"
+  },
+  {
+    "id": "t23FHC5hRDk",
+    "url": "https://www.youtube.com/watch?v=t23FHC5hRDk",
+    "title": "（取得不可: 非公開）",
+    "duration": 0,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "unavailable",
+    "playlist_ids": [
+      "PLWiFLcGkQgLx8lbno3zZEinqu5C19hwET"
+    ],
+    "review": {
+      "caption_analysis": "unavailable",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": false,
+      "media_downloaded": false,
+      "metadata_downloaded": false,
+      "last_acquisition_returncode": 1,
+      "unavailable_reason": "2026-12-15の取得時に非公開のため取得不可"
+    }
+  },
+  {
+    "id": "p_2tiP0qclQ",
+    "url": "https://www.youtube.com/watch?v=p_2tiP0qclQ",
+    "title": "超入門：ウェブサイトのパスワード保護～ウェブサイトへのパスワード攻撃の現状～",
+    "duration": 514,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLWiFLcGkQgLzLBM4bvlLJTbFV70GMx6H7"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        505
+      ],
+      "reviewed_on": "2026-12-15",
+      "caption_transcript_sha256": "730aa80872474e4d8f7f60fd47afee16ac0f5ae780086b1d5ef1a38fa511fd65"
+    },
+    "channel": "徳丸浩のウェブセキュリティ講座",
+    "upload_date": "20200624"
+  },
+  {
+    "id": "D2ZK2z7hCj8",
+    "url": "https://www.youtube.com/watch?v=D2ZK2z7hCj8",
+    "title": "超入門：ウェブサイトのパスワード保護～ウェブサイトのパスワード管理に対する誤解～",
+    "duration": 629,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLWiFLcGkQgLzLBM4bvlLJTbFV70GMx6H7"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        620
+      ],
+      "reviewed_on": "2026-12-15",
+      "caption_transcript_sha256": "77ac13f0dc36cf786c882ecca8ba93a8726565dd7de9738b1d087b3d7b2e08bf"
+    },
+    "channel": "徳丸浩のウェブセキュリティ講座",
+    "upload_date": "20200624"
+  },
+  {
+    "id": "5jHALFTQ0ow",
+    "url": "https://www.youtube.com/watch?v=5jHALFTQ0ow",
+    "title": "超入門：ウェブサイトのパスワード保護～ウェブサイトでパスワードを保護する方法～",
+    "duration": 964,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLWiFLcGkQgLzLBM4bvlLJTbFV70GMx6H7"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        957
+      ],
+      "reviewed_on": "2026-12-15",
+      "caption_transcript_sha256": "d6d67e96bfc33dcb1187907ccb9b1d9497b5ae773c839ebd17da2ad5c825c148"
+    },
+    "channel": "徳丸浩のウェブセキュリティ講座",
+    "upload_date": "20200626"
+  },
+  {
+    "id": "-JbTCJIuxxQ",
+    "url": "https://www.youtube.com/watch?v=-JbTCJIuxxQ",
+    "title": "脆弱性診断: CVE-2018-17082を用いてPHPのバージョンを特定する",
+    "duration": 740,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLWiFLcGkQgLwa1RODTOnvu1HzTlhc7_LY",
+      "PLWiFLcGkQgLyeD3RSzCP5NZbI4Zpz0fSp"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        732
+      ],
+      "reviewed_on": "2026-12-15",
+      "caption_transcript_sha256": "69c0c587179e40daaa670719a7f8042ee3d4e4d471bdc3c17d956d82dd792a1d"
+    },
+    "channel": "徳丸浩のウェブセキュリティ講座",
+    "upload_date": "20200601"
+  },
+  {
+    "id": "VUBR1rVAquw",
+    "url": "https://www.youtube.com/watch?v=VUBR1rVAquw",
+    "title": "CVE-2018-17082に学ぶHTTP Request Smuggling(HRS)入門",
+    "duration": 391,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLWiFLcGkQgLwa1RODTOnvu1HzTlhc7_LY"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        381
+      ],
+      "reviewed_on": "2026-12-15",
+      "caption_transcript_sha256": "9e241645e42357b2d0e7b6a0d83df7c95a0c65976eb4f8f539c87762ca84b47e"
+    },
+    "channel": "徳丸浩のウェブセキュリティ講座",
+    "upload_date": "20200601"
+  },
+  {
+    "id": "jhyB5bcrdyo",
+    "url": "https://www.youtube.com/watch?v=jhyB5bcrdyo",
+    "title": "CVE-2018-17082に学ぶHTTPキャッシュ汚染攻撃",
+    "duration": 695,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLWiFLcGkQgLwa1RODTOnvu1HzTlhc7_LY",
+      "PLWiFLcGkQgLyeD3RSzCP5NZbI4Zpz0fSp"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        688
+      ],
+      "reviewed_on": "2026-12-15",
+      "caption_transcript_sha256": "4300825fcaba76d52974a3ddf546153947137b909424ef7cf29df88858fe9308"
+    },
+    "channel": "徳丸浩のウェブセキュリティ講座",
+    "upload_date": "20200607"
+  },
+  {
+    "id": "SegCYc4_21U",
+    "url": "https://www.youtube.com/watch?v=SegCYc4_21U",
+    "title": "Nessusの無料版(Nessus Essentials)をインストールしてみよう",
+    "duration": 506,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLWiFLcGkQgLyTqLuCZH-x8Udwtpo6VHkQ",
+      "PLWiFLcGkQgLyeD3RSzCP5NZbI4Zpz0fSp"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        497
+      ],
+      "reviewed_on": "2026-12-15",
+      "caption_transcript_sha256": "489c0dcdbdbca90ed6fb5101b0ae92ae567922314c58f3b2b901fa50fe62d8cd"
+    },
+    "channel": "徳丸浩のウェブセキュリティ講座",
+    "upload_date": "20200520"
+  },
+  {
+    "id": "1TDP8Rlsdnc",
+    "url": "https://www.youtube.com/watch?v=1TDP8Rlsdnc",
+    "title": "初めてのNessus: 徳丸本VMをNessusでプラットフォーム診断してみよう",
+    "duration": 993,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLWiFLcGkQgLyTqLuCZH-x8Udwtpo6VHkQ",
+      "PLWiFLcGkQgLyeD3RSzCP5NZbI4Zpz0fSp"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        985
+      ],
+      "reviewed_on": "2026-12-15",
+      "caption_transcript_sha256": "1de4a6587f5d5a7e0e94a4aff8ed4229af622358f8bf75eadb369d6f35f8d475"
+    },
+    "channel": "徳丸浩のウェブセキュリティ講座",
+    "upload_date": "20200521"
+  },
+  {
+    "id": "VrP9B8tdW0g",
+    "url": "https://www.youtube.com/watch?v=VrP9B8tdW0g",
+    "title": "Nessus Essentialsのクレデンシャルスキャンによりパッチ適用状況を確認してみよう",
+    "duration": 445,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLWiFLcGkQgLyTqLuCZH-x8Udwtpo6VHkQ"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        1,
+        436
+      ],
+      "reviewed_on": "2026-12-15",
+      "caption_transcript_sha256": "e52fc508224d7e791053940c24fa2ac2288b4d0c6fdeaa9fb4877e80f42b1eef"
+    },
+    "channel": "徳丸浩のウェブセキュリティ講座",
+    "upload_date": "20200523"
+  },
+  {
+    "id": "fXVasf_Kyhs",
+    "url": "https://www.youtube.com/watch?v=fXVasf_Kyhs",
+    "title": "（取得不可: 非公開）",
+    "duration": 0,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "unavailable",
+    "playlist_ids": [
+      "PLWiFLcGkQgLzET56FepZ7tgT_QbpkdELU"
+    ],
+    "review": {
+      "caption_analysis": "unavailable",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": false,
+      "media_downloaded": false,
+      "metadata_downloaded": false,
+      "last_acquisition_returncode": 1,
+      "unavailable_reason": "2026-12-15の取得時に非公開のため取得不可"
+    }
+  },
+  {
+    "id": "y7wulJ2whQo",
+    "url": "https://www.youtube.com/watch?v=y7wulJ2whQo",
+    "title": "（取得不可: 非公開）",
+    "duration": 0,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "unavailable",
+    "playlist_ids": [
+      "PLWiFLcGkQgLzET56FepZ7tgT_QbpkdELU"
+    ],
+    "review": {
+      "caption_analysis": "unavailable",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": false,
+      "media_downloaded": false,
+      "metadata_downloaded": false,
+      "last_acquisition_returncode": 1,
+      "unavailable_reason": "2026-12-15の取得時に非公開のため取得不可"
+    }
+  },
+  {
+    "id": "XNgVeH12dEE",
+    "url": "https://www.youtube.com/watch?v=XNgVeH12dEE",
+    "title": "（取得不可: 削除）",
+    "duration": 0,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "unavailable",
+    "playlist_ids": [
+      "PLWiFLcGkQgLzET56FepZ7tgT_QbpkdELU"
+    ],
+    "review": {
+      "caption_analysis": "unavailable",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": false,
+      "media_downloaded": false,
+      "metadata_downloaded": false,
+      "last_acquisition_returncode": 1,
+      "unavailable_reason": "2026-12-15の取得時に削除のため取得不可"
+    }
+  },
+  {
+    "id": "fYAT9e-RmWk",
+    "url": "https://www.youtube.com/watch?v=fYAT9e-RmWk",
+    "title": "（取得不可: 非公開）",
+    "duration": 0,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "unavailable",
+    "playlist_ids": [
+      "PLWiFLcGkQgLzET56FepZ7tgT_QbpkdELU"
+    ],
+    "review": {
+      "caption_analysis": "unavailable",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": false,
+      "media_downloaded": false,
+      "metadata_downloaded": false,
+      "last_acquisition_returncode": 1,
+      "unavailable_reason": "2026-12-15の取得時に非公開のため取得不可"
+    }
+  },
+  {
+    "id": "NSVGtxAQ5yQ",
+    "url": "https://www.youtube.com/watch?v=NSVGtxAQ5yQ",
+    "title": "（取得不可: 非公開）",
+    "duration": 0,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "unavailable",
+    "playlist_ids": [
+      "PLWiFLcGkQgLzET56FepZ7tgT_QbpkdELU"
+    ],
+    "review": {
+      "caption_analysis": "unavailable",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": false,
+      "media_downloaded": false,
+      "metadata_downloaded": false,
+      "last_acquisition_returncode": 1,
+      "unavailable_reason": "2026-12-15の取得時に非公開のため取得不可"
+    }
+  },
+  {
+    "id": "Vvgmeu128ak",
+    "url": "https://www.youtube.com/watch?v=Vvgmeu128ak",
+    "title": "（取得不可: 非公開）",
+    "duration": 0,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "unavailable",
+    "playlist_ids": [
+      "PLWiFLcGkQgLzET56FepZ7tgT_QbpkdELU"
+    ],
+    "review": {
+      "caption_analysis": "unavailable",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": false,
+      "media_downloaded": false,
+      "metadata_downloaded": false,
+      "last_acquisition_returncode": 1,
+      "unavailable_reason": "2026-12-15の取得時に非公開のため取得不可"
+    }
+  },
+  {
+    "id": "BcotMnV-ovc",
+    "url": "https://www.youtube.com/watch?v=BcotMnV-ovc",
+    "title": "視聴者からの質問に答えるよ、カード情報をサイトに保持するサイトは非保持化に逆行?",
+    "duration": 389,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLWiFLcGkQgLzET56FepZ7tgT_QbpkdELU"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        381
+      ],
+      "reviewed_on": "2026-12-15",
+      "caption_transcript_sha256": "3ec13ad8d35201623508adc60c283c5fd403059ece26bb0ee4f6e003edd340eb"
+    },
+    "channel": "徳丸浩のウェブセキュリティ講座",
+    "upload_date": "20200510"
+  },
+  {
+    "id": "FpCabifwhKg",
+    "url": "https://www.youtube.com/watch?v=FpCabifwhKg",
+    "title": "（取得不可: 非公開）",
+    "duration": 0,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "unavailable",
+    "playlist_ids": [
+      "PLWiFLcGkQgLzET56FepZ7tgT_QbpkdELU"
+    ],
+    "review": {
+      "caption_analysis": "unavailable",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": false,
+      "media_downloaded": false,
+      "metadata_downloaded": false,
+      "last_acquisition_returncode": 1,
+      "unavailable_reason": "2026-12-15の取得時に非公開のため取得不可"
+    }
+  },
+  {
+    "id": "oh1gyuqdcH8",
+    "url": "https://www.youtube.com/watch?v=oh1gyuqdcH8",
+    "title": "（取得不可: 非公開）",
+    "duration": 0,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "unavailable",
+    "playlist_ids": [
+      "PLWiFLcGkQgLzET56FepZ7tgT_QbpkdELU"
+    ],
+    "review": {
+      "caption_analysis": "unavailable",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": false,
+      "media_downloaded": false,
+      "metadata_downloaded": false,
+      "last_acquisition_returncode": 1,
+      "unavailable_reason": "2026-12-15の取得時に非公開のため取得不可"
+    }
+  },
+  {
+    "id": "XiIPXQX8RRU",
+    "url": "https://www.youtube.com/watch?v=XiIPXQX8RRU",
+    "title": "もっとも悪用されたPHPの脆弱性CVE-2012-1823を検証する",
+    "duration": 547,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLWiFLcGkQgLwW2Z2oxXWuKJrZsPm4yeTK"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        1,
+        544
+      ],
+      "reviewed_on": "2026-12-15",
+      "caption_transcript_sha256": "5a83ce25986ef19b80284a98279f9ba3f830c4f39db75a00281360708577b4bf"
+    },
+    "channel": "徳丸浩のウェブセキュリティ講座",
+    "upload_date": "20200503"
+  },
+  {
+    "id": "aGS26pW2gY4",
+    "url": "https://www.youtube.com/watch?v=aGS26pW2gY4",
+    "title": "（取得不可: 非公開）",
+    "duration": 0,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "unavailable",
+    "playlist_ids": [
+      "PLWiFLcGkQgLyeD3RSzCP5NZbI4Zpz0fSp"
+    ],
+    "review": {
+      "caption_analysis": "unavailable",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": false,
+      "media_downloaded": false,
+      "metadata_downloaded": false,
+      "last_acquisition_returncode": 1,
+      "unavailable_reason": "2026-12-15の取得時に非公開のため取得不可"
+    }
+  },
+  {
+    "id": "VfGrpX3V6j8",
+    "url": "https://www.youtube.com/watch?v=VfGrpX3V6j8",
+    "title": "会員登録が混雑するとIDが重複してしまうサイトを作ってみた",
+    "duration": 409,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLWiFLcGkQgLyeD3RSzCP5NZbI4Zpz0fSp"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        402
+      ],
+      "reviewed_on": "2026-12-15",
+      "caption_transcript_sha256": "7caeeda33f8a61c17406720acf7bd1053fba06343cf438acb19c8ad7f599f908"
+    },
+    "channel": "徳丸浩のウェブセキュリティ講座",
+    "upload_date": "20200522"
+  },
+  {
+    "id": "wAMs2x_Ysa4",
+    "url": "https://www.youtube.com/watch?v=wAMs2x_Ysa4",
+    "title": "大抵の解説記事に存在するファイル名重複チェック時のTOCTOU競合脆弱性",
+    "duration": 964,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLWiFLcGkQgLyeD3RSzCP5NZbI4Zpz0fSp"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        958
+      ],
+      "reviewed_on": "2026-12-15",
+      "caption_transcript_sha256": "8bfe1f8d602071a890e88898416aa77ff944d05c183c0f05e3df7fea193744da"
+    },
+    "channel": "徳丸浩のウェブセキュリティ講座",
+    "upload_date": "20200528"
+  },
+  {
+    "id": "1MpNWGLTP1g",
+    "url": "https://www.youtube.com/watch?v=1MpNWGLTP1g",
+    "title": "徳丸本VMに1行追加するだけでメールアドレス改ざんの実習環境を作ろう",
+    "duration": 640,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLWiFLcGkQgLyeD3RSzCP5NZbI4Zpz0fSp"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        632
+      ],
+      "reviewed_on": "2026-12-15",
+      "caption_transcript_sha256": "7282b84ed47cb1eff4d0a992fa5831c7e34a6afcbf2f59f92a4c6a468e38f858"
+    },
+    "channel": "徳丸浩のウェブセキュリティ講座",
+    "upload_date": "20200604"
+  },
+  {
+    "id": "07k-7Q2xGzY",
+    "url": "https://www.youtube.com/watch?v=07k-7Q2xGzY",
+    "title": "徳丸本実習環境Docker版をWindows10/11に30分で導入する",
+    "duration": 1503,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLWiFLcGkQgLyeD3RSzCP5NZbI4Zpz0fSp"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        1,
+        1497
+      ],
+      "reviewed_on": "2026-12-15",
+      "caption_transcript_sha256": "c61664e6d811758e84c54d4b8b81b38a259e3e89c8280fa8690c76059bc67828"
+    },
+    "channel": "徳丸浩のウェブセキュリティ講座",
+    "upload_date": "20230204"
+  },
+  {
+    "id": "fwk-aThG6ik",
+    "url": "https://www.youtube.com/watch?v=fwk-aThG6ik",
+    "title": "安全でないデシリアライゼーション入門～基礎編～",
+    "duration": 547,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLWiFLcGkQgLzwCT3H5B9HprjkxXMjsbBn"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        1,
+        539
+      ],
+      "reviewed_on": "2026-12-15",
+      "caption_transcript_sha256": "1b96fb589f29aa24bdbfef94d93b74d1349ec62e45365d3e9f376ad527244743"
+    },
+    "channel": "徳丸浩のウェブセキュリティ講座",
+    "upload_date": "20200415"
+  },
+  {
+    "id": "KwaMa5b9_5E",
+    "url": "https://www.youtube.com/watch?v=KwaMa5b9_5E",
+    "title": "安全でないデシリアライゼーション入門～応用編～",
+    "duration": 1097,
+    "requested_speaker": "徳丸浩",
+    "requested_topic": "ウェブセキュリティ",
+    "status": "caption-reviewed-draft",
+    "playlist_ids": [
+      "PLWiFLcGkQgLzwCT3H5B9HprjkxXMjsbBn"
+    ],
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "last_acquisition_returncode": 0,
+      "caption_review_range_seconds": [
+        0,
+        1090
+      ],
+      "reviewed_on": "2026-12-15",
+      "caption_transcript_sha256": "0ddadb750955d1b0e57254ff7bc740b7c75ca74f9cce979d35ab6f1dbdfda3b4"
+    },
+    "channel": "徳丸浩のウェブセキュリティ講座",
+    "upload_date": "20200417"
   }
 ]

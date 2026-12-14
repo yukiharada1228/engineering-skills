@@ -91,7 +91,7 @@ def main():
         raise SystemExit(1)
     if args.write:
         date = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).date()
-        lines = ['# AIcia動画とSkillの対応監査', '', f'監査日: {date} JST。登録済み再生リストのスナップショット。', '',
+        lines = ['# 再生リスト動画とSkillの対応監査', '', f'監査日: {date} JST。登録済み再生リストのスナップショット。', '',
                  f"{report['playlists']}リスト・延べ{report['entries']}本・重複除外{report['unique']}本。字幕精読{report['reviewed']}本、Skill対応{report['covered']}本、対応するSkillは{report['skills']}個。", '',
                  'SKILL.mdから辿れる同梱referenceと出典メモ、確認日・範囲・字幕SHA-256を点検。字幕精読の記録を監査するもので、未実施の視聴やモデル性能を認定しない。全件DRAFT。', '']
         if args.local:

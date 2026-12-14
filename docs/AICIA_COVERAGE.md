@@ -1,12 +1,10 @@
-# AIcia動画とSkillの対応監査
+# 再生リスト動画とSkillの対応監査
 
-監査日: 2026-12-01 JST。登録済み再生リストのスナップショット。
+監査日: 2026-12-15 JST。登録済み再生リストのスナップショット。
 
-11リスト・延べ196本・重複除外161本。字幕精読161本、Skill対応161本、対応するSkillは95個。
+26リスト・延べ275本・重複除外224本。字幕精読209本、Skill対応209本、対応するSkillは116個。
 
 SKILL.mdから辿れる同梱referenceと出典メモ、確認日・範囲・字幕SHA-256を点検。字幕精読の記録を監査するもので、未実施の視聴やモデル性能を認定しない。全件DRAFT。
-
-ローカル入力の存在と非空、字幕ハッシュ、取得json3からの全文再構成を確認。計83,900行。全ての最終字幕が記録済み確認範囲内。元動画・字幕は配布しない。
 
 再実行: `python3 scripts/coverage_audit.py --require-complete`。原資料のある環境では `--local`、対応表の更新には `--write` を追加する。
 
@@ -173,3 +171,66 @@ SKILL.mdから辿れる同梱referenceと出典メモ、確認日・範囲・字
 | [【生成モデル】Normalizing Flow - 識別の分布の表現力がボトルネックなのだ【Normalizing Flow】GM vol. 16 #240 #VRアカデミア](../sources/notes/-qmjI9wnvyQ.md) | 0〜1307 | [variational-flow-posterior-check](../skills/variational-flow-posterior-check/SKILL.md) |
 | [【生成モデル】最適輸送入門 - 距離を加味した確率分布の比較が KL divergence の限界を打ち破る！【Oitimal Transport】GM vol. 17 #242 #VRアカデミア](../sources/notes/pLTt6lTGRCI.md) | 0〜1509 | [optimal-transport-distance-check](../skills/optimal-transport-distance-check/SKILL.md) |
 | [【生成モデル】Wasserstein GAN - GAN の学習困難性を打破！ with 最適輸送！【GAN】GM vol. 18 #245 #VRアカデミア](../sources/notes/HFpVEoYMwWk.md) | 0〜2703 | [wasserstein-critic-training-check](../skills/wasserstein-critic-training-check/SKILL.md) |
+| [Bad Todoで、いちばん簡単なSQLインジェクションを試してみた](../sources/notes/aXNhsQbeJec.md) | 0〜1110 | [manual-web-vulnerability-assessment](../skills/manual-web-vulnerability-assessment/SKILL.md) |
+| [脆弱性てんこ盛り～やられアプリBad TodoをWindows10にインストールする](../sources/notes/ZpJZdJP6ngk.md) | 0〜902 | [manual-web-vulnerability-assessment](../skills/manual-web-vulnerability-assessment/SKILL.md) |
+| [脆弱性てんこ盛り やられアプリ Bad Todo 公開の儀](../sources/notes/bVzZVw5U29Y.md) | 26〜3671 | [manual-web-vulnerability-assessment](../skills/manual-web-vulnerability-assessment/SKILL.md) |
+| [Bad Todoツアー～Bad Todoの機能を一通り試す～](../sources/notes/8MopUnF7pUw.md) | 0〜1567 | [manual-web-vulnerability-assessment](../skills/manual-web-vulnerability-assessment/SKILL.md) |
+| [Bad Todoでオープンリダイレクトを脆弱性診断してみよう（ネタバレ注意）](../sources/notes/gtt8UtFukYc.md) | 0〜1215 | [manual-web-vulnerability-assessment](../skills/manual-web-vulnerability-assessment/SKILL.md)、[open-redirect-review](../skills/open-redirect-review/SKILL.md) |
+| [DNSリバインディング(DNS Rebinding)入門](../sources/notes/s4EZgsfftL8.md) | 0〜800 | [dns-rebinding-defense](../skills/dns-rebinding-defense/SKILL.md) |
+| [DNSリバインディングにどう立ち向かうべきか（脅威編）](../sources/notes/o3IbELB08_E.md) | 0〜943 | [dns-rebinding-defense](../skills/dns-rebinding-defense/SKILL.md) |
+| [DNSリバインディングにどう立ち向かうべきか（対策編）](../sources/notes/gjWo2OYBYf8.md) | 0〜865 | [dns-rebinding-defense](../skills/dns-rebinding-defense/SKILL.md) |
+| [脆弱なWordPressを脆弱性実習環境用に徳丸本VMにインストールする](../sources/notes/Vq0fpWhRThk.md) | 1〜408 | [known-vulnerability-root-cause-debugging](../skills/known-vulnerability-root-cause-debugging/SKILL.md) |
+| [WordPressプラグインの脆弱性をVisual Studio Codeで解析しよう](../sources/notes/32iZDXbYl6k.md) | 0〜708 | [known-vulnerability-root-cause-debugging](../skills/known-vulnerability-root-cause-debugging/SKILL.md) |
+| [WordPressの脆弱性をVisual Studio Codeで解析しよう](../sources/notes/Ys56eHNmXTg.md) | 1〜615 | [known-vulnerability-root-cause-debugging](../skills/known-vulnerability-root-cause-debugging/SKILL.md) |
+| [偽Wi-Fiアクセスポイントで本当にパスワードは盗聴できるか試してみた](../sources/notes/k0xBCjWPqcU.md) | 0〜1026 | [session-cookie-transport-check](../skills/session-cookie-transport-check/SKILL.md) |
+| [常時SSLでもCookieの改ざんはできるワケ](../sources/notes/GP1eEit1quY.md) | 0〜905 | [session-cookie-transport-check](../skills/session-cookie-transport-check/SKILL.md) |
+| [TCP/IPを理解している人ほど間違いやすい 常時SSLでもCookieのSecure属性が必要な理由](../sources/notes/yXNOJE9kGK8.md) | 0〜602 | [session-cookie-transport-check](../skills/session-cookie-transport-check/SKILL.md) |
+| [（取得不可: 非公開）](../sources/notes/fpdQAEjgxOc.md) | 未確認 | 未対応 |
+| [セキュリティの制約でiモードが発展できなかった理由（わけ）](../sources/notes/747evh4mlRI.md) | 4〜3626 | [ambient-identity-auth-review](../skills/ambient-identity-auth-review/SKILL.md) |
+| [（取得不可: 非公開）](../sources/notes/ylfDiAyzJXs.md) | 未確認 | 未対応 |
+| [OWASP CSRF防御チートシートにツッコミをいれる](../sources/notes/IL5Im3mzz1o.md) | 5〜2716 | [csrf-defense-selection](../skills/csrf-defense-selection/SKILL.md) |
+| [Teratailの質問を見ながらだらだら配信するよ](../sources/notes/xqcEiXd90aM.md) | 未確認 | 未対応 |
+| [10月20日18:00～ライブ](../sources/notes/9s3k4TK72sY.md) | 11〜2709 | [manual-web-vulnerability-assessment](../skills/manual-web-vulnerability-assessment/SKILL.md) |
+| [『誰一人取り残さない、人にやさしいデジタル化』実現のカギ～『人にやさしいセキュリティ』を考える～](../sources/notes/JuEzVi3Xp6s.md) | 7〜3926 | [ambient-identity-auth-review](../skills/ambient-identity-auth-review/SKILL.md)、[phishing-aware-auth-design](../skills/phishing-aware-auth-design/SKILL.md) |
+| [レンタルサーバーにクレジットカード情報を保存できるかについての独り言](../sources/notes/XgUie6yvOuE.md) | 5〜1703 | [ec-card-data-protection](../skills/ec-card-data-protection/SKILL.md) |
+| [業界未経験者のセキュリティエンジニア就職に関する独り言（主に脆弱性診断員、Q&Aタイムあり）](../sources/notes/aa9RILidGes.md) | 2〜3018 | [local-app-security-testing](../skills/local-app-security-testing/SKILL.md) |
+| [（取得不可: 非公開）](../sources/notes/LvmttQW4LLI.md) | 未確認 | 未対応 |
+| [『クロスサイトスクリプティング対策』でGoogle検索した上位記事にツッコミを入れる](../sources/notes/rEAEUJ1oDjA.md) | 0〜3304 | [xss-defense-review](../skills/xss-defense-review/SKILL.md) |
+| [（取得不可: 非公開）](../sources/notes/60hcLvkRmBI.md) | 未確認 | 未対応 |
+| [お昼休みにQiitaの記事を見ながらだらだらライブ配信するよ](../sources/notes/8Ta-IQjGB64.md) | 3〜1517 | [cors-diagnosis](../skills/cors-diagnosis/SKILL.md)、[inherited-web-code-pitfall-review](../skills/inherited-web-code-pitfall-review/SKILL.md) |
+| [Teratailの質問を見ながらだらだら配信するよ](../sources/notes/vFVc_lzf-rA.md) | 0〜960 | [cors-diagnosis](../skills/cors-diagnosis/SKILL.md)、[inherited-web-code-pitfall-review](../skills/inherited-web-code-pitfall-review/SKILL.md) |
+| [2007年「例えば、PHPを避ける」と言われてしまった当時を懐かしむ](../sources/notes/CV4ooXEG2P8.md) | 3〜4792 | [inherited-web-code-pitfall-review](../skills/inherited-web-code-pitfall-review/SKILL.md) |
+| [セキュリティのHTTPレスポンスヘッダでどれくらい安全になる?](../sources/notes/NRaU_dRvncQ.md) | 8〜3756 | [csrf-defense-selection](../skills/csrf-defense-selection/SKILL.md)、[security-header-evaluation](../skills/security-header-evaluation/SKILL.md) |
+| [「ウェブ・セキュリティ実務知識試験」ベーター試験開始にあたり吉政忠志x徳丸浩バーチャル対談を実施いたしました。](../sources/notes/wVV92iKB2zs.md) | 7〜376 | [manual-web-vulnerability-assessment](../skills/manual-web-vulnerability-assessment/SKILL.md) |
+| [ウェブセキュリティ基礎試験予行問題集](../sources/notes/LMJSU9OlpRo.md) | 0〜526 | [security-header-evaluation](../skills/security-header-evaluation/SKILL.md) |
+| [ウェブセキュリティ基礎試験開始にあたり吉政忠志x徳丸浩バーチャル対談](../sources/notes/Fp-TpV7suuU.md) | 9〜391 | [manual-web-vulnerability-assessment](../skills/manual-web-vulnerability-assessment/SKILL.md) |
+| [クロスサイトスクリプティング(XSS)対策としてCookieのHttpOnly属性でどこまで安全になるのか](../sources/notes/4JREwhSC2dQ.md) | 0〜812 | [session-cookie-transport-check](../skills/session-cookie-transport-check/SKILL.md) |
+| [今日こそ理解するCORS](../sources/notes/yBcnonX8Eak.md) | 0〜1068 | [cors-diagnosis](../skills/cors-diagnosis/SKILL.md) |
+| [CORSの原理を知って正しく使おう](../sources/notes/ryztmcFf01Y.md) | 0〜885 | [cors-diagnosis](../skills/cors-diagnosis/SKILL.md) |
+| [（取得不可: 非公開）](../sources/notes/t23FHC5hRDk.md) | 未確認 | 未対応 |
+| [超入門：ウェブサイトのパスワード保護～ウェブサイトへのパスワード攻撃の現状～](../sources/notes/p_2tiP0qclQ.md) | 0〜505 | [web-password-protection](../skills/web-password-protection/SKILL.md) |
+| [超入門：ウェブサイトのパスワード保護～ウェブサイトのパスワード管理に対する誤解～](../sources/notes/D2ZK2z7hCj8.md) | 0〜620 | [web-password-protection](../skills/web-password-protection/SKILL.md) |
+| [超入門：ウェブサイトのパスワード保護～ウェブサイトでパスワードを保護する方法～](../sources/notes/5jHALFTQ0ow.md) | 0〜957 | [web-password-protection](../skills/web-password-protection/SKILL.md) |
+| [脆弱性診断: CVE-2018-17082を用いてPHPのバージョンを特定する](../sources/notes/-JbTCJIuxxQ.md) | 0〜732 | [published-vulnerability-impact-check](../skills/published-vulnerability-impact-check/SKILL.md) |
+| [CVE-2018-17082に学ぶHTTP Request Smuggling(HRS)入門](../sources/notes/VUBR1rVAquw.md) | 0〜381 | [http-smuggling-cache-poisoning-review](../skills/http-smuggling-cache-poisoning-review/SKILL.md) |
+| [CVE-2018-17082に学ぶHTTPキャッシュ汚染攻撃](../sources/notes/jhyB5bcrdyo.md) | 0〜688 | [http-smuggling-cache-poisoning-review](../skills/http-smuggling-cache-poisoning-review/SKILL.md) |
+| [Nessusの無料版(Nessus Essentials)をインストールしてみよう](../sources/notes/SegCYc4_21U.md) | 0〜497 | [platform-scan-triage](../skills/platform-scan-triage/SKILL.md) |
+| [初めてのNessus: 徳丸本VMをNessusでプラットフォーム診断してみよう](../sources/notes/1TDP8Rlsdnc.md) | 0〜985 | [platform-scan-triage](../skills/platform-scan-triage/SKILL.md) |
+| [Nessus Essentialsのクレデンシャルスキャンによりパッチ適用状況を確認してみよう](../sources/notes/VrP9B8tdW0g.md) | 1〜436 | [platform-scan-triage](../skills/platform-scan-triage/SKILL.md) |
+| [（取得不可: 非公開）](../sources/notes/fXVasf_Kyhs.md) | 未確認 | 未対応 |
+| [（取得不可: 非公開）](../sources/notes/y7wulJ2whQo.md) | 未確認 | 未対応 |
+| [（取得不可: 削除）](../sources/notes/XNgVeH12dEE.md) | 未確認 | 未対応 |
+| [（取得不可: 非公開）](../sources/notes/fYAT9e-RmWk.md) | 未確認 | 未対応 |
+| [（取得不可: 非公開）](../sources/notes/NSVGtxAQ5yQ.md) | 未確認 | 未対応 |
+| [（取得不可: 非公開）](../sources/notes/Vvgmeu128ak.md) | 未確認 | 未対応 |
+| [視聴者からの質問に答えるよ、カード情報をサイトに保持するサイトは非保持化に逆行?](../sources/notes/BcotMnV-ovc.md) | 0〜381 | [ec-card-data-protection](../skills/ec-card-data-protection/SKILL.md) |
+| [（取得不可: 非公開）](../sources/notes/FpCabifwhKg.md) | 未確認 | 未対応 |
+| [（取得不可: 非公開）](../sources/notes/oh1gyuqdcH8.md) | 未確認 | 未対応 |
+| [もっとも悪用されたPHPの脆弱性CVE-2012-1823を検証する](../sources/notes/XiIPXQX8RRU.md) | 1〜544 | [published-vulnerability-impact-check](../skills/published-vulnerability-impact-check/SKILL.md) |
+| [（取得不可: 非公開）](../sources/notes/aGS26pW2gY4.md) | 未確認 | 未対応 |
+| [会員登録が混雑するとIDが重複してしまうサイトを作ってみた](../sources/notes/VfGrpX3V6j8.md) | 0〜402 | [check-then-act-race-fix](../skills/check-then-act-race-fix/SKILL.md) |
+| [大抵の解説記事に存在するファイル名重複チェック時のTOCTOU競合脆弱性](../sources/notes/wAMs2x_Ysa4.md) | 0〜958 | [check-then-act-race-fix](../skills/check-then-act-race-fix/SKILL.md) |
+| [徳丸本VMに1行追加するだけでメールアドレス改ざんの実習環境を作ろう](../sources/notes/1MpNWGLTP1g.md) | 0〜632 | [account-update-authorization-check](../skills/account-update-authorization-check/SKILL.md) |
+| [徳丸本実習環境Docker版をWindows10/11に30分で導入する](../sources/notes/07k-7Q2xGzY.md) | 1〜1497 | [manual-web-vulnerability-assessment](../skills/manual-web-vulnerability-assessment/SKILL.md) |
+| [安全でないデシリアライゼーション入門～基礎編～](../sources/notes/fwk-aThG6ik.md) | 1〜539 | [untrusted-deserialization-review](../skills/untrusted-deserialization-review/SKILL.md) |
+| [安全でないデシリアライゼーション入門～応用編～](../sources/notes/KwaMa5b9_5E.md) | 0〜1090 | [untrusted-deserialization-review](../skills/untrusted-deserialization-review/SKILL.md) |
