@@ -1,10 +1,10 @@
 # Engineering Skills
 
-日本語の技術・プレゼン動画26本に基づく23個のAgent Skills、AIcia Solid Projectの数学・機械学習11再生リストに基づく95個、記事・スライド・聴講メモなど動画以外の資料に基づく5個、徳丸浩のウェブセキュリティ講座15再生リストに基づく19個を加えた全142個です。独自に再構成した資料であり、登壇者・著者による公式・監修済みのSkillsではありません。
+日本語の技術・プレゼン動画29本に基づく26個のAgent Skills、AIcia Solid Projectの数学・機械学習11再生リストに基づく95個、記事・スライド・聴講メモなど動画以外の資料に基づく5個、徳丸浩のウェブセキュリティ講座15再生リストに基づく19個を加えた全145個です。独自に再構成した資料であり、登壇者・著者による公式・監修済みのSkillsではありません。
 
-**現在は全142個ともDRAFTです。** 前回の12本は字幕を読み、代表映像を確認しました。2026-11-25にユーザーから字幕中心の確認でよいとの了承があり、音声付き全編視聴を必須の完了条件から外しました。実施していない視聴を実施済みとは記録しません。
+**現在は全145個ともDRAFTです。** 前回の12本は字幕を読み、代表映像を確認しました。2026-11-25にユーザーから字幕中心の確認でよいとの了承があり、音声付き全編視聴を必須の完了条件から外しました。実施していない視聴を実施済みとは記録しません。
 
-AIcia追加分は11リスト・延べ196本、重複を除いて161本・約67時間です。**全161本の字幕全文を精読し、95個のSkillへ整理しました。今回依頼された範囲のSkill化は完了しています。** 動画由来の23個と合わせて118個で、動画以外の資料に基づく5個（デザインシステム、フロントエンドのルールとテスト、TAKT、ゼロデイ対応）と、徳丸浩のウェブセキュリティ講座の19個が加わり全142個です。動画本体と日本語字幕も全161本取得済みです。
+AIcia追加分は11リスト・延べ196本、重複を除いて161本・約67時間です。**全161本の字幕全文を精読し、95個のSkillへ整理しました。今回依頼された範囲のSkill化は完了しています。** 動画由来の26個と合わせて121個で、動画以外の資料に基づく5個（デザインシステム、フロントエンドのルールとテスト、TAKT、ゼロデイ対応）と、徳丸浩のウェブセキュリティ講座の19個が加わり全145個です。動画本体と日本語字幕も全161本取得済みです。
 
 [動画ごとのSkill対応と監査結果](docs/AICIA_COVERAGE.md)、[再生リスト一覧](docs/AICIA_PLAYLISTS.md)、[確認記録](docs/REVIEW_STATUS.md)から出典と確認範囲を辿れます。全件DRAFTを維持し、音声付き全編視聴・全図表の照合・各モデルの学習性能の再現を完了したとはしていません。
 
@@ -21,7 +21,7 @@ npx skills add yukiharada1228/engineering-skills --list
 # 必要なSkillをCodexのユーザー領域へ導入
 npx skills add yukiharada1228/engineering-skills --skill presentation-story-rehearsal -a codex -g
 
-# 全142個をCodexへ導入（全件DRAFT）
+# 全145個をCodexへ導入（全件DRAFT）
 npx skills add yukiharada1228/engineering-skills --skill '*' -a codex -g
 ```
 
@@ -150,7 +150,7 @@ npx skills add yukiharada1228/engineering-skills --skill '*' -a codex -g
 | [oidc-workload-federation-check](skills/oidc-workload-federation-check/SKILL.md) | OIDCの信頼条件・短命認証情報・長期キーからの移行 | ムーザルちゃんねる OIDCフェデレーション |
 | [next-app-router-data-security](skills/next-app-router-data-security/SKILL.md) | DTOの転送境界・Server Actionsの本人確認と対象認可 | ムーザルちゃんねる Next.jsセキュリティ |
 | [reversible-development-workflow](skills/reversible-development-workflow/SKILL.md) | 原因仮説、技術検証、価値の増分、戻せる変更と作業履歴 | 和田卓人 私の開発ワークフロー |
-| [presentation-story-rehearsal](skills/presentation-story-rehearsal/SKILL.md) | プレゼン構成、話と表示の同期、録画練習、質疑 | リ レウォン 漢字ミッションの発表 |
+| [presentation-story-rehearsal](skills/presentation-story-rehearsal/SKILL.md) | プレゼン構成、話と表示の同期、つかみと画面の情報量、録画練習、質疑 | リ レウォン 漢字ミッションの発表、前田鎌利 2本 |
 | [design-system-layout-governance](skills/design-system-layout-governance/SKILL.md) | 複数製品のデザインシステム、レイアウト原則の言語化、版と要望の判断 | OPTiM記事2本・聴講メモ |
 | [deterministic-frontend-rules](skills/deterministic-frontend-rules/SKILL.md) | 配置・依存の向き・書き方のリンター化、画面とユースケースの対応 | 弁護士ドットコム スライド2本・聴講メモ |
 | [frontend-test-layering](skills/frontend-test-layering/SKILL.md) | テストの種類と実行時機、getByRole、観点の雛形、MSWの環境分け | 聴講メモ・弁護士ドットコム カバレッジ100% |
@@ -175,6 +175,9 @@ npx skills add yukiharada1228/engineering-skills --skill '*' -a codex -g
 | [ambient-identity-auth-review](skills/ambient-identity-auth-review/SKILL.md) | IP・中継ヘッダ・端末IDを本人確認に使う設計 | 徳丸浩 iモードライブ |
 | [phishing-aware-auth-design](skills/phishing-aware-auth-design/SKILL.md) | フィッシング耐性、登録・復旧経路、利用者負担 | 徳丸浩 人にやさしいセキュリティ |
 | [inherited-web-code-pitfall-review](skills/inherited-web-code-pitfall-review/SKILL.md) | 記事・Q&A・古いPHPから流用するコードの点検 | 徳丸浩 Q&A・PHP史ライブ |
+| [internal-approval-presentation](skills/internal-approval-presentation/SKILL.md) | 社内決裁の目的・判断基準の仮説、質疑とリスクの準備、資料の文字量 | 前田鎌利 社内プレゼンの技術 |
+| [sales-meeting-presentation](skills/sales-meeting-presentation/SKILL.md) | 社外商談のつかみ、相手別の資料、短い説明と議論、次回設定 | 前田鎌利 社外プレゼンの技術 |
+| [remote-presentation-meeting](skills/remote-presentation-meeting/SKILL.md) | リモート発表の時間割、チャットの質問、画面共有、会議の役割と議事録 | 前田鎌利 リモートプレゼンの技術 |
 
 $factor-analysis-vs-pca は潜在構造の解釈と圧縮を選び分ける場面、$bayes-conditioning は逆確率の計算に使えます。
 
