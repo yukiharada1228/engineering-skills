@@ -6862,5 +6862,53 @@
       "reviewed_on": "2026-12-25",
       "caption_transcript_sha256": "f4b8349dc9aec99d51fbd1da5134c0ddd23cbf9dfee8c16b756c556499d25741"
     }
+  },
+  {
+    "id": "dTO-tYqZOZg",
+    "requested_topic": "プレゼンテーション",
+    "requested_speaker": "孫 正義",
+    "url": "https://www.youtube.com/watch?v=dTO-tYqZOZg",
+    "status": "caption-reviewed-draft",
+    "title": "SoftBank World 2026 孫正義 特別講演",
+    "duration": 3975,
+    "channel": "ソフトバンク公式 ビジネスチャンネル",
+    "upload_date": "20260901",
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "caption_review_range_seconds": [
+        17,
+        3935
+      ],
+      "reviewed_on": "2026-12-25",
+      "caption_transcript_sha256": "a7746a46832ddbcd1895d2967d36208e91b86b4cb5d41ce9622308a946dd6f72"
+    }
+  },
+  {
+    "id": "2TMANDp9v3w",
+    "requested_topic": "プレゼンテーション",
+    "requested_speaker": "孫 正義",
+    "url": "https://www.youtube.com/watch?v=2TMANDp9v3w",
+    "status": "caption-reviewed-draft",
+    "title": "SoftBank World 2025 孫 正義 特別講演",
+    "duration": 2858,
+    "channel": "ソフトバンク公式 ビジネスチャンネル",
+    "upload_date": "20250831",
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "caption_review_range_seconds": [
+        0,
+        2841
+      ],
+      "reviewed_on": "2026-12-25",
+      "caption_transcript_sha256": "fd5af4eca887d7383aee8af43a99b8cfd57969bfecc53f917fb8fd42bd05817e"
+    }
   }
 ]
