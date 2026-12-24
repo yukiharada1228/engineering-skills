@@ -6790,5 +6790,77 @@
     },
     "channel": "徳丸浩のウェブセキュリティ講座",
     "upload_date": "20200417"
+  },
+  {
+    "id": "Z6fy72dWR1E",
+    "requested_topic": "プレゼンテーション",
+    "requested_speaker": "前田鎌利",
+    "url": "https://www.youtube.com/watch?v=Z6fy72dWR1E",
+    "status": "caption-reviewed-draft",
+    "title": "【孫正義が認めた、社内プレゼンの技術】伝えるべきは勇気と希望／質疑応答の準備方法／トヨタ、アマゾン、ソフトバンクの違い／使用フォント／13文字の法則／105文字の法則【プレゼンクリエイター前田鎌利】",
+    "duration": 1451,
+    "channel": "PIVOT 公式チャンネル",
+    "upload_date": "20230423",
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "caption_review_range_seconds": [
+        0,
+        1431
+      ],
+      "reviewed_on": "2026-12-25",
+      "caption_transcript_sha256": "9fd56353852d869f4896f65e5e092a5a9e4e2965c87dd6e079aa66df37417c26"
+    }
+  },
+  {
+    "id": "R8gn1w5xsto",
+    "requested_topic": "プレゼンテーション",
+    "requested_speaker": "前田鎌利",
+    "url": "https://www.youtube.com/watch?v=R8gn1w5xsto",
+    "status": "caption-reviewed-draft",
+    "title": "【孫正義が認めた、社外プレゼンの技術】社内プレゼンとの違いは感情／上限は8分／20秒以上同じ画面にしない／短い商談を複数回／写真と動画の賢い使い方／つかみの４パターン【プレゼンクリエイター前田鎌利】",
+    "duration": 1508,
+    "channel": "PIVOT 公式チャンネル",
+    "upload_date": "20230424",
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "caption_review_range_seconds": [
+        0,
+        1488
+      ],
+      "reviewed_on": "2026-12-25",
+      "caption_transcript_sha256": "85e4657003ab0736ced36ef92f8b56bd119586f0e207d885bfb8d6b17c6c46aa"
+    }
+  },
+  {
+    "id": "nu9YbjCqQP0",
+    "requested_topic": "プレゼンテーション",
+    "requested_speaker": "前田鎌利",
+    "url": "https://www.youtube.com/watch?v=nu9YbjCqQP0",
+    "status": "caption-reviewed-draft",
+    "title": "【リモートプレゼンの技術】15分でパッケージ化／本編は短く、議論を長く／アニメーションは減らす／話し方5つの鉄則／音量は普段の2割増し／リモート会議3つのルール／【プレゼンクリエイター前田鎌利】",
+    "duration": 1665,
+    "channel": "PIVOT 公式チャンネル",
+    "upload_date": "20230425",
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "caption_review_range_seconds": [
+        0,
+        1645
+      ],
+      "reviewed_on": "2026-12-25",
+      "caption_transcript_sha256": "f4b8349dc9aec99d51fbd1da5134c0ddd23cbf9dfee8c16b756c556499d25741"
+    }
   }
 ]
