@@ -34,7 +34,7 @@ DRAFT: [漢字ミッションの発表・質疑の分析](references/cbmThPKfwpM
 - 1枚に一つの主張を置き、キーメッセージは一目で読める長さにする。講師の13文字・105文字の目安は文字数を点検する手がかりで、規則ではない。読み上げないと伝わらない画面を削る。
 - 同じ画面を長く表示し続けていないか、台本の対応表で確認する。切替の速さより、聴き手が読み終えて話についてこられることを優先する。
 
-社内の決裁を求める場合はinternal-approval-presentation、社外の商談はsales-meeting-presentation、オンラインでの発表と会議運営はremote-presentation-meetingで扱う。
+5分前後のLTを一から作る・作り直す場合は、作る前に決める項目と点検の手順をlightning-talk-deck-buildで扱う。社内の決裁を求める場合はinternal-approval-presentation、社外の商談はsales-meeting-presentation、オンラインでの発表と会議運営はremote-presentation-meetingで扱う。
 
 ## 録画して改善する
 

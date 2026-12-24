@@ -6,7 +6,11 @@
     "title": "デザインシステムの作り方！システム構築から20以上製品の導入事例まで -構築編-",
     "author": "OPTiM プロモーション・デザインユニット UIチーム",
     "published": "2024-12-18",
-    "review": {"status": "read", "reviewed_on": "2026-12-12", "scope": "本文テキスト全体。図・Figma画面・制作リソースの画像は未確認。"}
+    "review": {
+      "status": "read",
+      "reviewed_on": "2026-12-12",
+      "scope": "本文テキスト全体。図・Figma画面・制作リソースの画像は未確認。"
+    }
   },
   {
     "id": "optim-ui-backstage-2023",
@@ -15,7 +19,11 @@
     "title": "UIデザインの舞台裏！",
     "author": "OPTiM プロモーション・デザインユニット UIチーム",
     "published": "2023-12-25",
-    "review": {"status": "read", "reviewed_on": "2026-12-12", "scope": "本文テキスト全体。比較調査などの画像は未確認。"}
+    "review": {
+      "status": "read",
+      "reviewed_on": "2026-12-12",
+      "scope": "本文テキスト全体。比較調査などの画像は未確認。"
+    }
   },
   {
     "id": "bengo4-deterministic-frontend-2026",
@@ -24,7 +32,11 @@
     "title": "決定的なフロントエンドアーキテクチャがいい",
     "author": "辻 佳佑（弁護士ドットコム）",
     "published": "2026-10-24",
-    "review": {"status": "read", "reviewed_on": "2026-12-12", "scope": "Speaker Deckのスライド抽出テキスト全85枚。発表音声・画像内の情報・PDFは未確認。"}
+    "review": {
+      "status": "read",
+      "reviewed_on": "2026-12-12",
+      "scope": "Speaker Deckのスライド抽出テキスト全85枚。発表音声・画像内の情報・PDFは未確認。"
+    }
   },
   {
     "id": "bengo4-lint-layers-2026",
@@ -33,7 +45,11 @@
     "title": "Lint の層を組み直した話",
     "author": "神戸 信亮（弁護士ドットコム）",
     "published": "2026-10-30",
-    "review": {"status": "read", "reviewed_on": "2026-12-12", "scope": "Speaker Deckのスライド抽出テキスト全体。発表音声・画像内の情報は未確認。"}
+    "review": {
+      "status": "read",
+      "reviewed_on": "2026-12-12",
+      "scope": "Speaker Deckのスライド抽出テキスト全体。発表音声・画像内の情報は未確認。"
+    }
   },
   {
     "id": "bengo4-coverage-100-2026",
@@ -42,7 +58,11 @@
     "title": "フロントエンドのテストカバレッジは 100%強制がいい",
     "author": "辻 佳佑（弁護士ドットコム）",
     "published": "2026-11-22",
-    "review": {"status": "read", "reviewed_on": "2026-12-12", "scope": "Speaker Deckのスライド抽出テキスト全体。発表音声・画像内の情報は未確認。"}
+    "review": {
+      "status": "read",
+      "reviewed_on": "2026-12-12",
+      "scope": "Speaker Deckのスライド抽出テキスト全体。発表音声・画像内の情報は未確認。"
+    }
   },
   {
     "id": "zenn-container-presentational",
@@ -51,7 +71,11 @@
     "title": "フロントエンドのデザインパターン 第7章 コンテナ・プレゼンテーションパターン",
     "author": "Shinya Fujino",
     "published": "2022-10-02",
-    "review": {"status": "unreadable", "reviewed_on": "2026-12-12", "scope": "有料チャプターのため本文を取得できず、目次のみ確認。Skillの根拠には使わない。"}
+    "review": {
+      "status": "unreadable",
+      "reviewed_on": "2026-12-12",
+      "scope": "有料チャプターのため本文を取得できず、目次のみ確認。Skillの根拠には使わない。"
+    }
   },
   {
     "id": "takt-readme",
@@ -60,7 +84,11 @@
     "title": "TAKT Agent Koordination Topology",
     "author": "nrslib",
     "published": "2026-12-12",
-    "review": {"status": "read", "reviewed_on": "2026-12-12", "scope": "README、docs/cli-reference.md、docs/workflows.mdのmainブランチ。版番号は未特定。実行は未実施。"}
+    "review": {
+      "status": "read",
+      "reviewed_on": "2026-12-12",
+      "scope": "README、docs/cli-reference.md、docs/workflows.mdのmainブランチ。版番号は未特定。実行は未実施。"
+    }
   },
   {
     "id": "codmon-php2shell-2026",
@@ -69,7 +97,11 @@
     "title": "PHP2Shellへの対応を振り返って",
     "author": "コドモン プロダクト開発部",
     "published": "2026-10-23",
-    "review": {"status": "read", "reviewed_on": "2026-12-12", "scope": "本文テキスト全体。"}
+    "review": {
+      "status": "read",
+      "reviewed_on": "2026-12-12",
+      "scope": "本文テキスト全体。"
+    }
   },
   {
     "id": "maintainer-notes-design-frontend-2026",
@@ -78,6 +110,23 @@
     "title": "デザインシステム・フロントエンド設計・テストに関する聴講メモ",
     "author": "リポジトリ管理者（登壇者・イベント名は記録なし）",
     "published": "2026-12-12",
-    "review": {"status": "read", "reviewed_on": "2026-12-12", "scope": "2026-12-12に提供された19:33〜20:18の短いメモ全体。元の発表は未確認のため、登壇者の主張としては扱わない。"}
+    "review": {
+      "status": "read",
+      "reviewed_on": "2026-12-12",
+      "scope": "2026-12-12に提供された19:33〜20:18の短いメモ全体。元の発表は未確認のため、登壇者の主張としては扱わない。"
+    }
+  },
+  {
+    "id": "maintainer-notes-lt-review-2026",
+    "kind": "user-notes",
+    "url": null,
+    "title": "5分LTのスライドと台本を作り直したときの指摘の記録",
+    "author": "リポジトリ管理者",
+    "published": "2026-12-25",
+    "review": {
+      "status": "read",
+      "reviewed_on": "2026-12-25",
+      "scope": "2026-12-25に、社内向け5分LT（技術の話）のスライドと台本を作り直す過程で管理者が出した指摘と、その都度の修正の全体。発表の本番や聴き手の反応は未確認。"
+    }
   }
 ]
