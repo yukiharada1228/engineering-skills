@@ -128,5 +128,18 @@
       "reviewed_on": "2026-12-25",
       "scope": "2026-12-25に、社内向け5分LT（技術の話）のスライドと台本を作り直す過程で管理者が出した指摘と、その都度の修正の全体。発表の本番や聴き手の反応は未確認。"
     }
+  },
+  {
+    "id": "maintainer-business-flow-skills-2026",
+    "kind": "user-notes",
+    "url": null,
+    "title": "業務フローの聞き出しと設計の下書きを行うSkill（非公開版）の取り込み記録",
+    "author": "リポジトリ管理者",
+    "published": "2026-12-26",
+    "review": {
+      "status": "read",
+      "reviewed_on": "2026-12-26",
+      "scope": "管理者が作った非公開のSkill 2つ（business-flow、flow-to-system）のSKILL.md、reference、スクリプト7本の全体。スクリプトは架空の例で実行して確かめた。実際の業務ヒアリングでの有効性は未確認。"
+    }
   }
 ]

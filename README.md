@@ -179,6 +179,8 @@ npx skills add yukiharada1228/engineering-skills --skill '*' -a codex -g
 | [sales-meeting-presentation](skills/sales-meeting-presentation/SKILL.md) | 社外商談のつかみ、相手別の資料、短い説明と議論、次回設定 | 前田鎌利 社外プレゼンの技術 |
 | [remote-presentation-meeting](skills/remote-presentation-meeting/SKILL.md) | リモート発表の時間割、チャットの質問、画面共有、会議の役割と議事録 | 前田鎌利 リモートプレゼンの技術 |
 | [lightning-talk-deck-build](skills/lightning-talk-deck-build/SKILL.md) | 5分LTの一つの言葉と数字、弱点とお願い、話し言葉の台本、画面の整理と確認 | 管理者の指摘の記録、前田鎌利 3本、孫正義 2本 |
+| [business-flow](skills/business-flow/SKILL.md) | 業務ヒアリングの台本、文字起こしからのアクティビティ図、確認済みと推測の区別、次に聞く質問 | 管理者が作ったSkillの取り込み（スクリプト付き） |
+| [flow-to-system](skills/flow-to-system/SKILL.md) | 業務フローからイベントストーミングの下書きと用語集を作り、足りない点を質問に戻す（試作） | 管理者が作ったSkillの取り込み（スクリプト付き） |
 
 $factor-analysis-vs-pca は潜在構造の解釈と圧縮を選び分ける場面、$bayes-conditioning は逆確率の計算に使えます。
 
