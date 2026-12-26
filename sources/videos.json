@@ -7030,5 +7030,29 @@
       "reviewed_on": "2026-12-27",
       "caption_transcript_sha256": "94fd788065a256d8c4531ad8ad7c728da55b31a12057d28813c9408ec6016172"
     }
+  },
+  {
+    "id": "8Q4igUOWglQ",
+    "requested_topic": "最短で顧客に信頼される営業とヒアリング",
+    "requested_speaker": "山本剛義（マツリカ）",
+    "url": "https://www.youtube.com/watch?v=8Q4igUOWglQ",
+    "status": "caption-reviewed-draft",
+    "title": "【最短で顧客に信頼されるには】「状況いかがですか？」はもったいない／営業は医者を見習うべき／ヒアリングの罠",
+    "duration": 2634,
+    "channel": "PIVOT 公式チャンネル",
+    "upload_date": "20250313",
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "caption_review_range_seconds": [
+        0,
+        2614
+      ],
+      "reviewed_on": "2026-12-27",
+      "caption_transcript_sha256": "9b518c82e6f995dfc0c59a6c775c1e48a505908e7c3efd6a5c4bcd12227ec99b"
+    }
   }
 ]
