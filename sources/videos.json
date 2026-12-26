@@ -6934,5 +6934,29 @@
       "reviewed_on": "2026-12-26",
       "caption_transcript_sha256": "1593d65339d62295f6ce62aeedbbd7e84906b8b51fcefabff8e89d69c070d947"
     }
+  },
+  {
+    "id": "Q-FJ3XmFlT8",
+    "requested_topic": "テスト駆動開発の基調講演とライブコーディング",
+    "requested_speaker": "和田卓人",
+    "url": "https://www.youtube.com/watch?v=Q-FJ3XmFlT8",
+    "status": "caption-reviewed-draft",
+    "title": "TDD Boot Camp 2020 Online #1 基調講演/ライブコーディング",
+    "duration": 8375,
+    "channel": "TDDBC-Online",
+    "upload_date": "20200801",
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "caption_review_range_seconds": [
+        24,
+        8374
+      ],
+      "reviewed_on": "2026-12-27",
+      "caption_transcript_sha256": "5aea8d29a40e96717480d4263773e3190e01f8f7603435b8f9015b57b1e4de79"
+    }
   }
 ]
