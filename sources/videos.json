@@ -6982,5 +6982,29 @@
       "reviewed_on": "2026-12-27",
       "caption_transcript_sha256": "49a74cbf900b96e3457bda6d8e77d46d69e5becb1824fa52017eae11c9af825f"
     }
+  },
+  {
+    "id": "GYSaR5m7dNs",
+    "requested_topic": "アーキテクチャレベルで考える開発生産性",
+    "requested_speaker": "ミノ駆動",
+    "url": "https://www.youtube.com/watch?v=GYSaR5m7dNs",
+    "status": "caption-reviewed-draft",
+    "title": "アーキテクチャレベルで考える開発生産性 / 合同会社DMM.com ミノ駆動",
+    "duration": 2035,
+    "channel": "開発生産性 Developer Productivity Engineering",
+    "upload_date": "20240801",
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "caption_review_range_seconds": [
+        0,
+        2033
+      ],
+      "reviewed_on": "2026-12-27",
+      "caption_transcript_sha256": "1afe34e8f39875f69ad5ff1c0fc0b6995123b93247ca6b37e4d734ad6ac520a0"
+    }
   }
 ]
