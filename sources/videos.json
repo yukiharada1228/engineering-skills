@@ -7006,5 +7006,29 @@
       "reviewed_on": "2026-12-27",
       "caption_transcript_sha256": "1afe34e8f39875f69ad5ff1c0fc0b6995123b93247ca6b37e4d734ad6ac520a0"
     }
+  },
+  {
+    "id": "37MLp_3ye1E",
+    "requested_topic": "QA・ソフトウェアテスト研修（テスト技法）",
+    "requested_speaker": "松尾（MIXI QAグループ）",
+    "url": "https://www.youtube.com/watch?v=37MLp_3ye1E",
+    "status": "caption-reviewed-draft",
+    "title": "QA・ソフトウェアテスト研修【MIXI 26新卒技術研修】",
+    "duration": 6638,
+    "channel": "MIXI TECH&DESIGN ",
+    "upload_date": "20260724",
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "caption_review_range_seconds": [
+        0,
+        6635
+      ],
+      "reviewed_on": "2026-12-27",
+      "caption_transcript_sha256": "94fd788065a256d8c4531ad8ad7c728da55b31a12057d28813c9408ec6016172"
+    }
   }
 ]
