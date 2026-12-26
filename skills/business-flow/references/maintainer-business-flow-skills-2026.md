@@ -6,14 +6,14 @@ source-id: maintainer-business-flow-skills-2026
 
 ## 取り込んだもの
 
-- business-flow: 手順（準備・整理・図・報告）、質問の型（`questions.md`）、flow.json の形（`schema.md`）、スクリプト4本（`check_flow.py`、`draw_uml.py`、`build_sheet.py`、`build_slide.py`）。
+- business-flow: 手順（準備・整理・図・報告）、質問の型（`questions.md`）、flow.json の形（`schema.md`）、Googleへの取り込みの手順書2つ、スクリプト5本（`check_flow.py`、`draw_uml.py`、`build_sheet.py`、`build_slide.py`、`upload_sheet.sh`）。
 - flow-to-system: 手順（イベントストーミングの下書き、ホットスポットの探し方、用語集、質問を flow.json へ戻す）、events.json の形（`schema.md`）、スクリプト3本（`check_events.py`、`merge_questions.py`、`build_events.py`）。
 
 手順の文章とスクリプトの中身は、下の「変えた点」を除き、非公開版のままである。
 
 ## 変えた点
 
-- 特定のブラウザ自動化ツールでGoogleスプレッドシートへ自動で取り込むスクリプトと、その手順書は取り込んでいない。使う人の環境に依存するため。代わりに、手で取り込む手順と、取り込んだ後に見る点を `google-import.md` にまとめた。
+- Googleスプレッドシートへ取り込むスクリプト（`upload_sheet.sh`）と、Googleスプレッドシート・Googleスライドの手順書は、ego-browser（使う人がログインしているブラウザを操作する道具）を前提にしたまま取り込んだ。ego-browser がない環境では、手順書の最後にある手での取り込みを使う。
 - 非公開版にある評価用の架空の事例（経費精算の1回目のヒアリング、採点項目8つ）は取り込んでいない。
 - 各SKILL.mdにDRAFTの表示と、この記録へのリンクを足した。referenceの各ファイルに `source-id` を足した。
 
@@ -33,10 +33,10 @@ source-id: maintainer-business-flow-skills-2026
 
 ## 確かめた範囲
 
-- 取り込んだ7本のスクリプトを、架空の経費精算の会話から作った flow.json と events.json で実行し、点検・図（png、xlsx、pptx）・質問の戻し・設計の下書き（xlsx）が作られることを確かめた。確かめた環境は macOS、Python 3.14、uv。
+- `upload_sheet.sh` を除く7本のスクリプトを、架空の経費精算の会話から作った flow.json と events.json で実行し、点検・図（png、xlsx、pptx）・質問の戻し・設計の下書き（xlsx）が作られることを確かめた。確かめた環境は macOS、Python 3.14、uv。
 - 図は画像を開いて、文字切れと線のつながりを目で見た。
 - 実際の業務ヒアリングで、質問の数の上限（30分で10問、次に聞くのは5つまで、未回答は15問まで等）や聞き方が有効かは、ここでは確かめていない。これらは管理者の経験による目安である。
-- Windows・Linuxでの実行、Googleスプレッドシート・Googleスライドへの取り込みは、今回は確かめていない。
+- `upload_sheet.sh` の実行と、Googleスプレッドシート・Googleスライドへの取り込みは、今回は確かめていない。Googleの画面が変わると動かなくなる。Windows・Linuxでの実行も確かめていない。
 
 ## 解釈の限界
 

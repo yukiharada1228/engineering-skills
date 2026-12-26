@@ -383,4 +383,4 @@ PIVOT 公式チャンネルの前田鎌利出演回3本（Z6fy72dWR1E 社内プ�
 
 ## 2026-12-26 業務フローの聞き出しと設計の下書き（管理者のSkillの取り込み）
 
-管理者が業務ヒアリング用に作った非公開のSkill 2つを、`maintainer-business-flow-skills-2026`（user-notes）として登録し、business-flowとflow-to-systemを追加。動画・記事を出典としない初めてのSkillで、手順とスクリプト7本（点検、UMLのアクティビティ図、xlsx、pptx、イベントの点検、質問の戻し、設計の下書き）を同梱する。特定のブラウザ自動化ツールに依存するGoogleへの自動取り込みと、評価用の架空事例は取り込まず、手で取り込む手順に置き換えた。案件名・人名・社名は元のSkillにも記録にも含まれない。質問の数の上限や聞き方は管理者の経験による目安で、実際のヒアリングでの有効性は未確認。flow-to-systemは試作で、To-Beと要件は扱わない。全体148 Skills、全件DRAFT。
+管理者が業務ヒアリング用に作った非公開のSkill 2つを、`maintainer-business-flow-skills-2026`（user-notes）として登録し、business-flowとflow-to-systemを追加。動画・記事を出典としない初めてのSkillで、手順とスクリプト8本（点検、UMLのアクティビティ図、xlsx、pptx、Googleスプレッドシートへの取り込み、イベントの点検、質問の戻し、設計の下書き）を同梱する。Googleへの取り込みは ego-browser を前提にしたまま取り込んだ。評価用の架空事例は取り込んでいない。案件名・人名・社名は元のSkillにも記録にも含まれない。質問の数の上限や聞き方は管理者の経験による目安で、実際のヒアリングでの有効性は未確認。flow-to-systemは試作で、To-Beと要件は扱わない。全体148 Skills、全件DRAFT。

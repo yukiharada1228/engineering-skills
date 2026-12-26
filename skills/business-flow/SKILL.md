@@ -5,7 +5,7 @@ description: 業務ヒアリングの準備と整理を行い、アクティビ�
 
 # 業務フローの聞き出しと図の作成
 
-DRAFT: リポジトリ管理者が業務ヒアリング用に作ったSkillを取り込んだもの。動画や文献を出典とせず、質問の数などの目安は管理者の経験による。スクリプトの動作は架空の例で確かめたが、実際のヒアリングでの有効性は未確認。取り込んだ範囲と確かめた範囲は[取り込み記録](references/maintainer-business-flow-skills-2026.md)。
+DRAFT: リポジトリ管理者が業務ヒアリング用に作ったSkillを取り込んだもの。動画や文献を出典とせず、質問の数などの目安は管理者の経験による。図と点検のスクリプトの動作は架空の例で確かめたが、実際のヒアリングでの有効性は未確認。Googleへの取り込み（`upload_sheet.sh` と手順書）は、使う人がログインしている ego-browser を前提にしており、今回は実行していない。取り込んだ範囲と確かめた範囲は[取り込み記録](references/maintainer-business-flow-skills-2026.md)。
 
 使う人は、聞き出すのが得意ではない。何を聞くか・どこが抜けているかはこちらで考え、使う人には「読むだけの質問」と「見せるだけの図」を渡す。
 
@@ -93,8 +93,8 @@ uv run <skill>/scripts/build_sheet.py flow.json -o 業務名.xlsx
 - 「本筋が終了まで届いていない」が出たら、`nodes` の順番か `"main": true` を直す。
 - 一緒にできる `業務名.png` を開き、文字切れ、線の重なり、分岐と合流のつながりを自分の目で見る。
 - シートの図は画像なので、直接は直せない。直す時は flow.json を直して作り直す。
-- **使う人やお客さんが図を自分で直したい時は、スライドも作る。** 箱と矢印を1つずつ動かせる。`uv run <skill>/scripts/build_slide.py flow.json -o 業務名.pptx` で作る。スライドで直した内容は、頼まれたら読み取って flow.json に写す。
-- **GoogleスプレッドシートやGoogleスライドにする**: 使う人に、Googleドライブに置いてよいかを確認してから、`references/google-import.md` の手順で行う。共有はしない。共有は使う人が決める。
+- **使う人やお客さんが図を自分で直したい時は、Googleスライドも作る。** 箱と矢印を1つずつ動かせる。`uv run <skill>/scripts/build_slide.py flow.json -o 業務名.pptx` で作り、`references/google-slides.md` の手順で取り込む。スライドで直した内容は、頼まれたら読み取って flow.json に写す。
+- **Googleスプレッドシートにする**: 使う人に、Googleドライブに置いてよいかを確認してから、`references/google-sheets.md` の手順で行う。共有はしない。共有は使う人が決める。
 
 ## 使う人への報告（会議の後）
 
