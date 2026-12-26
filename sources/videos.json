@@ -6958,5 +6958,29 @@
       "reviewed_on": "2026-12-27",
       "caption_transcript_sha256": "5aea8d29a40e96717480d4263773e3190e01f8f7603435b8f9015b57b1e4de79"
     }
+  },
+  {
+    "id": "ueqjypYJnxk",
+    "requested_topic": "開発生産性の観点から考える自動テスト",
+    "requested_speaker": "和田卓人",
+    "url": "https://www.youtube.com/watch?v=ueqjypYJnxk",
+    "status": "caption-reviewed-draft",
+    "title": "開発生産性の観点から考える自動テスト / タワーズ・クエスト株式会社 和田 卓人",
+    "duration": 2767,
+    "channel": "開発生産性 Developer Productivity Engineering",
+    "upload_date": "20240801",
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "caption_review_range_seconds": [
+        0,
+        2764
+      ],
+      "reviewed_on": "2026-12-27",
+      "caption_transcript_sha256": "49a74cbf900b96e3457bda6d8e77d46d69e5becb1824fa52017eae11c9af825f"
+    }
   }
 ]
