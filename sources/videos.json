@@ -6910,5 +6910,29 @@
       "reviewed_on": "2026-12-25",
       "caption_transcript_sha256": "fd5af4eca887d7383aee8af43a99b8cfd57969bfecc53f917fb8fd42bd05817e"
     }
+  },
+  {
+    "id": "RBOfyJIkTTA",
+    "requested_topic": "退会処理の設計（物理削除・論理削除、外部連携、保存期間）",
+    "requested_speaker": "ムーザルちゃんねる",
+    "url": "https://www.youtube.com/watch?v=RBOfyJIkTTA",
+    "status": "caption-reviewed-draft",
+    "title": "退会処理は「物理削除」か「論理削除」か？ 素朴に作ると漏洩・DB停止につながる理由",
+    "duration": 1815,
+    "channel": "ムーザルちゃんねる",
+    "upload_date": "20261225",
+    "review": {
+      "caption_analysis": "reviewed",
+      "full_audiovisual_review": false,
+      "automatic_japanese_captions_downloaded": true,
+      "media_downloaded": false,
+      "metadata_downloaded": true,
+      "caption_review_range_seconds": [
+        1,
+        1810
+      ],
+      "reviewed_on": "2026-12-26",
+      "caption_transcript_sha256": "1593d65339d62295f6ce62aeedbbd7e84906b8b51fcefabff8e89d69c070d947"
+    }
   }
 ]
